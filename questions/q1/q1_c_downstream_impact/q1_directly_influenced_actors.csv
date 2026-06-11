@@ -1,0 +1,8 @@
+actor_name,actor_type,edge
+Cassette Future,MusicalGroup,InStyleOf
+Silver Veil,MusicalGroup,LyricalReferenceTo
+The Phantom Operators,MusicalGroup,InterpolatesFrom
+The Hollow Monarchs,MusicalGroup,InStyleOf
+Seraphina Vale,Person,LyricalReferenceTo
+Jaye Finch,Person,InterpolatesFrom
+Copper Canyon Ghosts,MusicalGroup,DirectlySamples

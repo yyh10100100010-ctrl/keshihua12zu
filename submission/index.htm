@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VAST 2025 MC1 - Oceanus Folk: Then and Now</title>
+  <style>
+    :root {
+      --ink: #151428;
+      --muted: #5b5c70;
+      --paper: #fbfbff;
+      --panel: #ffffff;
+      --line: #ddddec;
+      --violet: #6e36ef;
+      --cyan: #009ed8;
+      --magenta: #d42bd8;
+      --amber: #ce7a12;
+      --deep: #17123b;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: linear-gradient(180deg, #f7f6ff 0%, #fff 34%, #f8f9ff 100%);
+      font-family: "Segoe UI", "Microsoft YaHei", Arial, sans-serif;
+      line-height: 1.62;
+    }
+    a { color: var(--violet); text-decoration: none; font-weight: 650; }
+    a:hover { text-decoration: underline; }
+    main {
+      width: min(1120px, calc(100% - 36px));
+      margin: 0 auto;
+      padding: 42px 0 72px;
+    }
+    header {
+      padding: 44px 44px 40px;
+      color: #fff;
+      background:
+        radial-gradient(circle at 18% 8%, rgba(212,43,216,.46), transparent 31%),
+        radial-gradient(circle at 88% 18%, rgba(0,158,216,.38), transparent 34%),
+        linear-gradient(135deg, #12102e 0%, #211158 56%, #38115b 100%);
+      border-radius: 10px;
+      box-shadow: 0 28px 80px rgba(24, 18, 58, .24);
+    }
+    .kicker {
+      margin: 0 0 10px;
+      color: #8beaff;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+    h1 {
+      margin: 0;
+      font-size: clamp(34px, 5vw, 58px);
+      line-height: 1.02;
+      letter-spacing: 0;
+    }
+    .subtitle {
+      max-width: 820px;
+      margin: 18px 0 0;
+      color: rgba(255,255,255,.82);
+      font-size: 18px;
+    }
+    nav {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 24px;
+    }
+    nav a {
+      color: #fff;
+      border: 1px solid rgba(255,255,255,.24);
+      background: rgba(255,255,255,.08);
+      padding: 8px 12px;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+    section {
+      margin-top: 28px;
+      padding: 32px;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      box-shadow: 0 14px 48px rgba(18, 16, 48, .08);
+    }
+    h2 {
+      margin: 0 0 14px;
+      font-size: 28px;
+      line-height: 1.18;
+      color: var(--deep);
+    }
+    h3 {
+      margin: 22px 0 8px;
+      font-size: 20px;
+      color: var(--deep);
+    }
+    p { margin: 0 0 12px; }
+    ul { margin: 8px 0 0 20px; padding: 0; }
+    li { margin: 5px 0; }
+    .lead {
+      color: var(--muted);
+      font-size: 17px;
+      max-width: 900px;
+    }
+    .answer {
+      margin: 14px 0 18px;
+      padding: 15px 18px;
+      border-left: 5px solid var(--violet);
+      background: #f4f0ff;
+      border-radius: 0 8px 8px 0;
+      font-weight: 650;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 18px;
+    }
+    .metric {
+      padding: 16px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #fcfcff;
+    }
+    .metric strong {
+      display: block;
+      font-size: 28px;
+      color: var(--violet);
+      line-height: 1;
+      margin-bottom: 7px;
+    }
+    .metric span { color: var(--muted); font-size: 14px; }
+    figure {
+      margin: 18px 0 8px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      overflow: hidden;
+      background: #f7f8ff;
+    }
+    figure img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    figcaption {
+      padding: 10px 14px;
+      color: var(--muted);
+      font-size: 14px;
+      border-top: 1px solid var(--line);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 14px 0 18px;
+      font-size: 15px;
+    }
+    th, td {
+      border: 1px solid var(--line);
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th { background: #f0effb; color: var(--deep); }
+    .links {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 14px;
+    }
+    .links a {
+      display: inline-block;
+      padding: 9px 12px;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      background: #fafaff;
+    }
+    .note {
+      color: var(--muted);
+      font-size: 14px;
+    }
+    code, pre {
+      font-family: Consolas, "SFMono-Regular", monospace;
+      background: #f2f2fa;
+      border-radius: 6px;
+    }
+    code { padding: 2px 5px; }
+    pre { padding: 14px; overflow: auto; border: 1px solid var(--line); }
+    footer {
+      margin-top: 24px;
+      color: var(--muted);
+      font-size: 14px;
+      text-align: center;
+    }
+    @media (max-width: 880px) {
+      header, section { padding: 24px; }
+      .grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="kicker">VAST Challenge 2025 · Mini-Challenge 1</p>
+    <h1>Oceanus Folk: Then and Now</h1>
+    <p class="subtitle">
+      基于音乐知识图谱追踪 Sailor Shift 的职业发展、Oceanus Folk 的全球扩散路径，
+      并预测未来五年最可能崛起的新锐 Oceanus Folk 艺人。
+    </p>
+    <nav aria-label="page navigation">
+      <a href="#overview">Overview</a>
+      <a href="#q1">Q1 Career Portrait</a>
+      <a href="#q2">Q2 Genre Diffusion</a>
+      <a href="#q3">Q3 Prediction</a>
+      <a href="#reproducibility">Reproducibility</a>
+      <a href="../index.html">Project Home</a>
+    </nav>
+  </header>
+
+  <section id="overview">
+    <h2>Overview</h2>
+    <p class="lead">
+      本项目把 VAST 2025 MC1 的知识图谱拆成两类关系：一类是表演、作曲、作词、制作、成员关系等
+      <strong>创作/合作关系</strong>，另一类是 <code>InStyleOf</code>、<code>CoverOf</code>、
+      <code>DirectlySamples</code>、<code>InterpolatesFrom</code>、<code>LyricalReferenceTo</code>
+      等 <strong>影响关系</strong>。我们用这些关系回答三组问题：Sailor Shift 从哪里来、Oceanus Folk 如何扩散、
+      未来谁可能成为新的 Oceanus Folk 明星。
+    </p>
+    <div class="answer">
+      总结论：Sailor Shift 不只是 Oceanus Folk 的成功个案，而是把本土海洋民谣转换成跨流派影响网络的关键枢纽。
+      Oceanus Folk 的扩散不是平滑增长，而是围绕 Sailor 的出道、突破与高产期形成多次脉冲。
+    </div>
+    <div class="grid">
+      <div class="metric"><strong>17,412</strong><span>graph nodes in the music knowledge graph</span></div>
+      <div class="metric"><strong>37,857</strong><span>graph edges encoding creation and influence relations</span></div>
+      <div class="metric"><strong>3</strong><span>major analysis modules: Q1 career, Q2 diffusion, Q3 prediction</span></div>
+    </div>
+  </section>
+
+  <section id="q1">
+    <h2>Q1 · Sailor Shift Career Portrait</h2>
+    <p class="lead">
+      题目要求：帮助 Silas 全面理解 Sailor Shift 的职业发展脉络，包括她受到哪些音乐人/流派影响、
+      与谁合作，以及她直接或间接影响了哪些音乐人和 Oceanus Folk 社群成员。
+    </p>
+
+    <h3>Q1-a: 她长期以来主要受谁影响？</h3>
+    <div class="answer">
+      Sailor Shift 不是被单一人物塑造，而是长期从跨类型上游作品群中吸收养分。
+      她的 Oceanus Folk 声音更像是把 Indie Rock、Alternative Rock、Dream Pop、Indie Folk、
+      Americana 等外部类型资源转译为本土海洋民谣表达。
+    </div>
+    <ul>
+      <li>上游影响关系包括 <code>InStyleOf</code>、<code>CoverOf</code>、<code>DirectlySamples</code>、<code>LyricalReferenceTo</code>。</li>
+      <li>典型上游作品包括 <em>The Crown We Wear</em>、<em>Parallel Memories</em>、<em>Our Inevitable Path</em> 等。</li>
+      <li>这说明 Sailor 的风格不是线性继承，而是多源输入后的再组织。</li>
+    </ul>
+
+    <h3>Q1-b: 她曾与谁合作？</h3>
+    <div class="answer">
+      Sailor Shift 的合作网络高度集中：Ivy Echos 是核心支点，Maya Jensen、Lila Hartman、
+      Jade Thompson、Sophie Ramirez 等构成稳定创作圈。
+    </div>
+    <ul>
+      <li>Q1 汇总显示 Sailor 被署名的作品共 38 件，并明确归属 Ivy Echos。</li>
+      <li>Ivy Echos 是最重要的合作节点，Maya Jensen 等成员则承担作曲、表演、制作等不同角色。</li>
+      <li>合作网络解释了 Sailor 的职业跃迁：作品产出与合作密度共同推动影响力上升。</li>
+    </ul>
+
+    <h3>Q1-c: 她影响了谁，以及如何影响更广泛社群？</h3>
+    <div class="answer">
+      Sailor 的影响通过直接受影响艺人继续扩散，再进入电子流行、独立流行、前卫民谣等邻近社区。
+      她的作用不是单点传播，而是把 Oceanus Folk 送入更宽的跨类型网络。
+    </div>
+    <figure>
+      <img src="../questions/q1/outputs/figures/q1_fig5_ego_network.png" alt="Sailor Shift ego network visualization">
+      <figcaption>Q1 ego network: 左侧为上游影响，中部为 Sailor/Ivy Echos 合作核心，右侧为下游影响对象。</figcaption>
+    </figure>
+    <div class="links">
+      <a href="../questions/q1/outputs/html/Sailor%20Shift%20Q1%20Interactive.html">Open Q1 Interactive Dashboard</a>
+      <a href="../questions/q1/outputs/html/Sailor%20Shift%20Q1%203D%20Command%20Center.html">Open Q1 3D Dashboard</a>
+      <a href="../questions/q1/outputs/reports/q1_summary.txt">Q1 Summary Data</a>
+    </div>
+  </section>
+
+  <section id="q2">
+    <h2>Q2 · Oceanus Folk Influence Diffusion</h2>
+    <p class="lead">
+      题目要求：可视化 Oceanus Folk 在全球音乐世界中的传播路径与演化趋势，判断影响力扩散是断续跳跃还是渐进式上升，
+      找出受影响最深的流派和头部艺人，并反向分析 Sailor 崛起后 Oceanus Folk 自身的变化。
+    </p>
+
+    <h3>Q2-a: 影响力是断续跳跃，还是渐进式上升？</h3>
+    <div class="answer">
+      Oceanus Folk 的扩散是脉冲式跳跃，不是平滑的渐进增长。
+      2004-2016 年影响量很低；2017 年出现第一次明显跃升；2023 年达到 45 首的主要峰值；
+      2026-2029 年维持每年 40-45 首的高位。
+    </div>
+    <figure>
+      <img src="../questions/q2/q2_a_temporal_diffusion/output/task2-1_influence_timeline.png" alt="Oceanus Folk influence timeline">
+      <figcaption>Q2-a timeline: Oceanus Folk influence shows burst-like peaks rather than a smooth linear rise.</figcaption>
+    </figure>
+
+    <h3>Q2-b: 哪些音乐流派和头部艺人受其影响最深？</h3>
+    <table>
+      <thead>
+        <tr><th>Category</th><th>Top results</th><th>Interpretation</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Genres influenced by Oceanus Folk</td>
+          <td>Desert Rock 40, Dream Pop 35, Indie Folk 31, Space Rock 29, Americana 10</td>
+          <td>Oceanus Folk 主要向另类与独立音乐圈渗透，而不是首先进入传统民谣或大众流行中心。</td>
+        </tr>
+        <tr>
+          <td>Top artists influenced</td>
+          <td>Min He 8; Xiuying Li, Xia Cui, Qiang Cui, Gang Lin each 7; Yan Zou, Guiying Liao, Lei Jin, Zacharie Martins, Qiang Yuan each 6</td>
+          <td>亚洲姓名艺人占比较高，提示 Oceanus Folk 在亚洲市场可能存在特殊传播路径。</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3>Q2-c: Sailor 崛起后，Oceanus Folk 自身发生了什么演变？</h3>
+    <div class="answer">
+      Oceanus Folk 从边缘传统民谣转向高产、融合现代元素的混合风格。
+      当代灵感主要来自 Indie Folk，同时吸纳 Lo-Fi Electronica、Dream Pop、Alternative Rock、Darkwave 等流派。
+    </div>
+    <ul>
+      <li>Indie Folk 是最强的外部灵感来源之一，连接数达到 82。</li>
+      <li>Lo-Fi Electronica 显示很强的自我强化和电子化纹理。</li>
+      <li>2026-2029 年的持续高峰说明 Sailor 的成功带来了风格生产与跨界连接的双重放大。</li>
+    </ul>
+    <div class="links">
+      <a href="../questions/q2/q2_a_temporal_diffusion/output/task2-1_influence_timeline.html">Open Q2-a Timeline</a>
+      <a href="../questions/q2/q2_b_genres_and_artists/output/task2-2_oceanus_influence.html">Open Q2-b Influence Chart</a>
+      <a href="../questions/q2/q2_c_oceanus_evolution/output/task2-3_sunburst.html">Open Q2-c Evolution Sunburst</a>
+    </div>
+  </section>
+
+  <section id="q3">
+    <h2>Q3 · Artist Patterns And Future-Star Prediction</h2>
+    <p class="lead">
+      题目要求：可视化三位代表性艺人的职业生涯轨迹，对比其人气增长曲线与影响力辐射模式，
+      并基于这些特征预测未来五年内最可能崛起的三位 Oceanus Folk 新星。
+    </p>
+
+    <h3>Q3-a: 三类代表性成长范式</h3>
+    <table>
+      <thead>
+        <tr><th>Pattern</th><th>Representative reading</th><th>Meaning</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Vertical breakout</td>
+          <td>Sailor Shift</td>
+          <td>长期深耕 Oceanus Folk，并在关键年份形成陡峭突破。</td>
+        </tr>
+        <tr>
+          <td>Slow-burn evergreen</td>
+          <td>Long-career representative artist</td>
+          <td>通过长期稳定高质量作品积累行业影响力。</td>
+        </tr>
+        <tr>
+          <td>Fast-burst adaptive</td>
+          <td>High-output emerging artist</td>
+          <td>依靠近期活跃、多角色能力和跨类型适应快速积累影响。</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3>Q3-b: 未来五年最可能崛起的 Oceanus Folk 新星</h3>
+    <div class="answer">
+      预测模型使用 7 个可解释指标：下游影响 30%、重要作品 22%、2025 年后活跃度 18%、
+      曲风多样性 12%、角色多样性 10%、最新作品年份 5%、Oceanus Folk 契合度 3%。
+      这 7 项权重合计 100%。
+    </div>
+    <table>
+      <thead>
+        <tr><th>Rank</th><th>Predicted artist</th><th>Score</th><th>Why this artist ranks high</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td>Angelika Osojca</td>
+          <td>0.767</td>
+          <td>下游影响高、代表作多、近期仍活跃，综合能力最均衡。</td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>Joshua Herring</td>
+          <td>0.695</td>
+          <td>2025 年后作品数高，曲风和角色覆盖广，具备快速增长势头。</td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>Andrew Williams</td>
+          <td>0.690</td>
+          <td>下游影响和代表作数量强，虽然角色和曲风广度略低，但基础影响力很高。</td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="note">
+      Joshua Herring 和 Andrew Williams 分数非常接近，二者排序对模型权重细节较敏感；
+      但两人都稳定进入前三候选，因此结论的重点是“这三人最值得关注”。
+    </p>
+    <div class="links">
+      <a href="../questions/q3/q3_a_artist_career_patterns/output/top3_person_dashboard.html">Open Q3 Dashboard</a>
+      <a href="../questions/q3/q3_b_future_star_prediction/output/exclude_top3_remain97_person_data.json">Prediction Candidate Data</a>
+      <a href="../questions/q3/README.md">Q3 Method README</a>
+    </div>
+  </section>
+
+  <section id="reproducibility">
+    <h2>Reproducibility</h2>
+    <p>
+      代码仓库已经按 Q1/Q2/Q3 和小问整理。原始图谱主副本位于 <code>data/raw/MC1_graph.json</code>；
+      部分小问目录保留局部数据副本，方便评审直接进入对应文件夹运行脚本。
+    </p>
+    <pre><code>python -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt
+python run_all.py</code></pre>
+    <div class="links">
+      <a href="../index.html">Open Full Project Home</a>
+      <a href="../README.md">Repository README</a>
+      <a href="../docs/project_summary.md">Project Summary</a>
+    </div>
+  </section>
+
+  <footer>
+    VAST Challenge 2025 MC1 · Oceanus Folk: Then and Now · submission/index.htm
+  </footer>
+</main>
+</body>
+</html>

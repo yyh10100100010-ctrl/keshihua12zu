@@ -1,0 +1,33 @@
+work_year,work_name,work_genre,edge,target_name,target_type,target_year,target_genre
+2028,Electric Eel Love,Oceanus Folk,CoverOf,The Crown We Wear,Song,2022,Indie Rock
+2028,Electric Eel Love,Oceanus Folk,InStyleOf,Twelve Bells of Augsburg,Song,2026,Psychedelic Rock
+2030,Driftwood Lullaby,Oceanus Folk,InStyleOf,Echoes of Forgotten Light,Song,2004,Alternative Rock
+2032,Saltwater Hymn,Oceanus Folk,InStyleOf,Parallel Memories,Song,2028,Dream Pop
+2034,Barnacle Heart,Oceanus Folk,InStyleOf,Our Inevitable Path,Song,2017,Indie Folk
+2034,Moon Over the Tide,Oceanus Folk,LyricalReferenceTo,Silent Steps in the Forest's Embrace,Song,2023,Avant-Garde Folk
+2034,Moon Over the Tide,Oceanus Folk,InterpolatesFrom,Divergent Memories,Song,2017,Indie Folk
+2036,Fog & Fiddle,Oceanus Folk,InterpolatesFrom,Coastal Whispers of Biscay,Song,2031,Alternative Rock
+2036,Fog & Fiddle,Oceanus Folk,InStyleOf,Provence Aria,Song,2023,Indie Rock
+2038,Stormsong,Oceanus Folk,DirectlySamples,Exoskeleton Dissolve,Song,2020,Indie Rock
+2038,Stormsong,Oceanus Folk,InStyleOf,When the Bar Lights Go Up,Song,2000,Emo/Pop Punk
+2038,Electric Reverie,Oceanus Folk,InStyleOf,Folklore's Heartbeat,Song,2033,Blues Rock
+2038,Electric Reverie,Oceanus Folk,InterpolatesFrom,Reflejo Interior,Song,1983,Americana
+2031,Tidesworn Ballads,Oceanus Folk,CoverOf,Dreamscape of Judgment,Song,2023,Symphonic Metal
+2029,Tides of Echos,Oceanus Folk,InterpolatesFrom,Weathered Miles,Song,2023,Doom Metal
+2029,Tides of Echos,Oceanus Folk,InStyleOf,The Long Way Home,Album,2023,Dream Pop
+2033,Melancholy Circuitry,Americana,CoverOf,Twilight's Threshold,Song,2007,Synthwave
+2024,The Kelp Forest Canticles,Oceanus Folk,DirectlySamples,Hallowed Transaction,Album,2017,Doom Metal
+2024,The Kelp Forest Canticles,Oceanus Folk,CoverOf,Für uns alle zusammen,Song,2017,Alternative Rock
+2026,Salt-Kissed Rhymes,Oceanus Folk,InterpolatesFrom,Caught in the Cricket Crease,Album,2014,Lo-Fi Electronica
+2026,Salt-Kissed Rhymes,Oceanus Folk,InStyleOf,The Void Inside,Song,2017,Dream Pop
+2030,Salty Dreams,Oceanus Folk,InStyleOf,Susurros de Pasión,Song,2004,Synthwave
+2030,Salty Dreams,Oceanus Folk,CoverOf,Partisan's Lament,Song,2030,Indie Pop
+2034,Coral Beats,Oceanus Folk,CoverOf,Harvest Dance at Ler Valley,Song,2010,Psychedelic Rock
+2034,Coral Beats,Oceanus Folk,InStyleOf,Sacred Fragments,Song,2003,Synthwave
+2038,Oceanbound,Oceanus Folk,LyricalReferenceTo,Bold Without Apology,Song,2010,Indie Rock
+2038,Oceanbound,Oceanus Folk,LyricalReferenceTo,Altitude of Mistakes,Song,2015,Americana
+2028,High Tide Heartbeat,Oceanus Folk,InterpolatesFrom,Addicted to Your Heartache,Album,2004,Southern Gothic Rock
+,Sailor Shift,,DirectlySamples,Ivy Echos,MusicalGroup,,
+,Sailor Shift,,InStyleOf,The Saltwater Weavers,MusicalGroup,,
+,Sailor Shift,,LyricalReferenceTo,Drowned Harbor,MusicalGroup,,
+,Sailor Shift,,InStyleOf,The Fiddle & The Fjord,MusicalGroup,,

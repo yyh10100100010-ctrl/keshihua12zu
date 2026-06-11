@@ -1,0 +1,129 @@
+Sailor Shift id: 17255
+Credited Sailor works: 38
+  2024 | The Kelp Forest Canticles | Album | Oceanus Folk | LyricistOf
+  2025 | Luminescent Tides | Album | Oceanus Folk | LyricistOf
+  2026 | Shoreline Sonnets | Album | Oceanus Folk | LyricistOf
+  2028 | Chord of the Deep | Song | Oceanus Folk | PerformerOf
+  2028 | Electric Eel Love | Song | Oceanus Folk | PerformerOf
+  2028 | High Tide Heartbeat | Song | Oceanus Folk | PerformerOf
+  2028 | Sun-Drenched Daydream | Song | Oceanus Folk | PerformerOf
+  2028 | Tidal Pop Waves | Album | Oceanus Folk | LyricistOf,PerformerOf
+  2029 | Tides of Echos | Album | Oceanus Folk | LyricistOf
+  2030 | Driftwood Lullaby | Song | Oceanus Folk | PerformerOf
+  2030 | Heart of the Habitat | Song | Oceanus Folk | PerformerOf
+  2030 | Reef Rhythm | Song | Oceanus Folk | PerformerOf
+  2030 | Salty Dreams | Album | Oceanus Folk | LyricistOf,PerformerOf
+  2030 | Seashell Serenade | Song | Oceanus Folk | PerformerOf
+  2031 | Hidden Depths | Album | Oceanus Folk | LyricistOf
+  2031 | Neon Heartbeat | Album | Synthwave | LyricistOf
+  2031 | Submerged Sonatas | Album | Oceanus Folk | LyricistOf,PerformerOf
+  2031 | Tidesworn Ballads | Album | Oceanus Folk | LyricistOf,PerformerOf
+  2032 | Saltwater Hymn | Song | Oceanus Folk | PerformerOf
+  2032 | The Current & The Chord | Album | Oceanus Folk | LyricistOf,PerformerOf
+  2033 | Ballads for the End of Time | Album | Oceanus Folk | LyricistOf
+  2033 | Melancholy Circuitry | Album | Americana | LyricistOf
+  2034 | Barnacle Heart | Song | Oceanus Folk | PerformerOf
+  2034 | Coral Beats | Album | Oceanus Folk | LyricistOf,PerformerOf
+  2034 | Drifting Between the Stars and the Sea | Album | Oceanus Folk | LyricistOf
+  2034 | Into the Current | Song | Oceanus Folk | PerformerOf
+  2034 | Moon Over the Tide | Song | Oceanus Folk | PerformerOf
+  2035 | Artificial Sunsets | Album | Oceanus Folk | LyricistOf
+  2036 | Fog & Fiddle | Song | Oceanus Folk | PerformerOf
+  2036 | The Fisherman's Prayer | Song | Oceanus Folk | PerformerOf
+  2036 | Tides & Ballads | Album | Oceanus Folk | LyricistOf,PerformerOf
+  2037 | Ballads for the Low Tide | Album | Oceanus Folk | LyricistOf
+  2038 | Electric Reverie | Album | Oceanus Folk | LyricistOf
+  2038 | Oceanbound | Album | Oceanus Folk | LyricistOf,PerformerOf
+  2038 | Stormsong | Song | Oceanus Folk | PerformerOf
+  2040 | Echoes of the Deep | Album | Oceanus Folk | LyricistOf,PerformerOf
+  2040 | Salt in My Veins | Song | Oceanus Folk | PerformerOf
+  2040 | The Last Mariner | Song | Oceanus Folk | PerformerOf
+Groups: Ivy Echos
+
+Top upstream influence people/groups:
+  Miss Jennifer Williams: 1 (Person)
+  William Robinson: 1 (Person)
+  Judy Yang: 1 (Person)
+  Joanna Avery: 1 (Person)
+  Molly Gonzalez: 1 (Person)
+  Jeremiah Love: 1 (Person)
+  Zachary Francis: 1 (Person)
+  Robert Woods: 1 (Person)
+  Igor Dyś: 1 (Person)
+  Ping Jin: 1 (Person)
+  Tao Wen: 1 (Person)
+  Guiying Ren: 1 (Person)
+  Lei Shi: 1 (Person)
+  Wei Liang: 1 (Person)
+  Shannon Harvey: 1 (Person)
+
+Direct upstream influence works:
+  The Crown We Wear (2022, Indie Rock): 1
+  Twelve Bells of Augsburg (2026, Psychedelic Rock): 1
+  Echoes of Forgotten Light (2004, Alternative Rock): 1
+  Parallel Memories (2028, Dream Pop): 1
+  Our Inevitable Path (2017, Indie Folk): 1
+  Silent Steps in the Forest's Embrace (2023, Avant-Garde Folk): 1
+  Divergent Memories (2017, Indie Folk): 1
+  Coastal Whispers of Biscay (2031, Alternative Rock): 1
+  Provence Aria (2023, Indie Rock): 1
+  Exoskeleton Dissolve (2020, Indie Rock): 1
+  When the Bar Lights Go Up (2000, Emo/Pop Punk): 1
+  Folklore's Heartbeat (2033, Blues Rock): 1
+  Reflejo Interior (1983, Americana): 1
+  Dreamscape of Judgment (2023, Symphonic Metal): 1
+  Weathered Miles (2023, Doom Metal): 1
+
+Top collaborators:
+  Ivy Echos: 11 | {'PerformerOf': 11}
+  Maya Jensen: 4 | {'ComposerOf': 4}
+  Arlo Sterling: 3 | {'LyricistOf': 3}
+  Lyra Blaze: 3 | {'ComposerOf': 3}
+  Orion Cruz: 3 | {'ComposerOf': 3}
+  Elara May: 3 | {'ComposerOf': 3}
+  Cassian Rae: 3 | {'ComposerOf': 3}
+  The Brine Choir: 3 | {'PerformerOf': 3}
+  Bea Azure: 3 | {'PerformerOf': 2, 'LyricistOf': 1}
+  Kael Storm: 3 | {'PerformerOf': 2, 'ComposerOf': 1}
+  Lila "Lilly" Hartman: 3 | {'ComposerOf': 3}
+  Jade Thompson: 3 | {'ComposerOf': 3}
+  Sophie Ramirez: 3 | {'LyricistOf': 3}
+  Kai Reynolds: 2 | {'PerformerOf': 1, 'LyricistOf': 1}
+  Rusty Riggins: 2 | {'LyricistOf': 2}
+  Ewan MacCrae: 2 | {'LyricistOf': 2}
+  Freya Lindholm: 2 | {'ComposerOf': 2}
+  Zane Cruz: 1 | {'LyricistOf': 1}
+  Iris Moon: 1 | {'ComposerOf': 1}
+  Violet Engines: 1 | {'PerformerOf': 1}
+
+Directly influenced people/groups:
+  Cassette Future: InStyleOf (MusicalGroup)
+  Silver Veil: LyricalReferenceTo (MusicalGroup)
+  The Phantom Operators: InterpolatesFrom (MusicalGroup)
+  The Hollow Monarchs: InStyleOf (MusicalGroup)
+  Seraphina Vale: LyricalReferenceTo (Person)
+  Jaye Finch: InterpolatesFrom (Person)
+  Copper Canyon Ghosts: DirectlySamples (MusicalGroup)
+Downstream influenced works directly citing Sailor works: 1
+Works by directly influenced actors: 49
+Oceanus Folk downstream through direct/indirect paths: 7; second order Oceanus Folk: 0
+Top downstream people/groups:
+  The Hollow Monarchs: 2 (MusicalGroup)
+  N.V. Blake: 1 (Person)
+  Ivy Steele: 1 (Person)
+  Nate Wild: 1 (Person)
+  Scarlett Moon: 1 (Person)
+  Cassette Future: 1 (MusicalGroup)
+  Silver Veil: 1 (MusicalGroup)
+  The Phantom Operators: 1 (MusicalGroup)
+  Seraphina Vale: 1 (Person)
+  Jaye Finch: 1 (Person)
+  Copper Canyon Ghosts: 1 (MusicalGroup)
+Downstream genres:
+  Synthpop: 8
+  Indie Pop: 8
+  Avant-Garde Folk: 8
+  Post-Apocalyptic Folk: 7
+  Lo-Fi Electronica: 7
+  Oceanus Folk: 7
+  Jazz Surf Rock: 5

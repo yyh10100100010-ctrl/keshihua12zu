@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+.DS_Store
+Thumbs.db
+*.log
+*.aux
+*.out
+*.toc
+outputs/edge_profile_test/
+outputs/source_extract/
+questions/**/output/*.tmp
+questions/**/outputs/*.tmp
+*.zip

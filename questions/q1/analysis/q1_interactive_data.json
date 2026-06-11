@@ -1,0 +1,1983 @@
+{
+  "sailor": {
+    "id": 17255,
+    "name": "Sailor Shift",
+    "group": [
+      "Ivy Echos"
+    ]
+  },
+  "careerWorks": [
+    {
+      "id": 17265,
+      "name": "Dancer of the Dappled Light",
+      "type": "Song",
+      "year": 2024,
+      "genre": "Oceanus Folk",
+      "notable": false,
+      "roles": [
+        "PerformerOf"
+      ],
+      "upstreamCount": 0,
+      "downstreamCount": 0
+    },
+    {
+      "id": 17264,
+      "name": "Sunken Bell Song",
+      "type": "Song",
+      "year": 2024,
+      "genre": "Oceanus Folk",
+      "notable": false,
+      "roles": [
+        "PerformerOf"
+      ],
+      "upstreamCount": 0,
+      "downstreamCount": 0
+    },
+    {
+      "id": 17261,
+      "name": "The Kelp Forest Canticles",
+      "type": "Album",
+      "year": 2024,
+      "genre": "Oceanus Folk",
+      "notable": true,
+      "roles": [
+        "LyricistOf"
+      ],
+      "upstreamCount": 2,
+      "downstreamCount": 0
+    },
+    {
+      "id": 17266,
+      "name": "Whispers in the Fronds",
+      "type": "Song",
+      "year": 2024,
+      "genre": "Oceanus Folk",
+      "notable": false,
+      "roles": [
+        "PerformerOf"
+      ],
+      "upstreamCount": 0,
+      "downstreamCount": 0
+    },
+    {
+      "id": 17268,
+      "name": "Deepsea Fireflies",
+      "type": "Song",
+      "year": 2025,
+      "genre": "Oceanus Folk",
+      "notable": false,
+      "roles": [
+        "PerformerOf"
+      ],
+      "upstreamCount": 0,
+      "downstreamCount": 1
+    },
+    {
+      "id": 17262,
+      "name": "Luminescent Tides",
+      "type": "Album",
+      "year": 2025,
+      "genre": "Oceanus Folk",
+      "notable": true,
+      "roles": [
+        "LyricistOf"
+      ],
+      "upstreamCount": 0,
+      "downstreamCount": 0
+    },
+    {
+      "id": 17267,
+      "name": "The Angler's Lantern",
+      "type": "Song",
+      "year": 2025,
+      "genre": "Oceanus Folk",
+      "notable": false,
+      "roles": [
+        "PerformerOf"
+      ],
+      "upstreamCount": 0,
+      "downstreamCount": 0
+    },
+    {
+      "id": 17270,
+      "name": "Salt-Kissed Rhymes",
+      "type": "Song",
+      "year": 2026,
+      "genre": "Oceanus Folk",
+      "notable": true,
+      "roles": [
+        "PerformerOf"
+      ],
+      "upstreamCount": 2,
+      "downstreamCount": 0
+    },
+    {
+      "id": 17269,
+      "name": "Sandpiper's Serenade",
+      "type": "Song",
+      "year": 2026,
+      "genre": "Oceanus Folk",
+      "notable": false,
+      "roles": [
+        "PerformerOf"
+      ],
+      "upstreamCount": 0,
+      "downstreamCount": 0
+    },
+    {
+      "id": 17263,
+      "name": "Shoreline Sonnets",
+      "type": "Album",
+      "year": 2026,
+      "genre": "Oceanus Folk",
+      "notable": true,
+      "roles": [
+        "LyricistOf"
+      ],
+      "upstreamCount": 0,
+      "downstreamCount": 0
+    },
+    {
+      "id": 17271,
+      "name": "Tidepool Epigrams",
+      "type": "Song",
+      "year": 2026,
+      "genre": "Oceanus Folk",
+      "notable": false,
+      "roles": [
+        "PerformerOf"
+      ],
+      "upstreamCount": 0,
+      "downstreamCount": 0
+    },
+    {
+      "id": 17282,
+      "name": "Chord of the Deep",
+      "type": "Song",
+      "year": 2028,
+      "genre": "Oceanus Folk",
+      "notable": false,
+      "roles": [
+        "PerformerOf"
+      ],
+      "upstreamCount": 0,
+      "downstreamCount": 0
+    },
+    {
+      "id": 17280,
+      "name": "Electric Eel Love",
+      "type": "Song",
+      "year": 2028,
+      "genre": "Oceanus Folk",
+      "notable": true,
+      "roles": [
+        "PerformerOf"
+      ],
+      "upstreamCount": 2,
+      "downstreamCount": 0
+    },
+    {
+      "id": 17279,
+      "name": "High Tide Heartbeat",
+      "type": "Song",
+      "year": 2028,
+      "genre": "Oceanus Folk",
+      "notable": false,
+      "roles": [
+        "PerformerOf"
+      ],
+      "upstreamCount": 1,
+      "downstreamCount": 0
+    },
+    {
+      "id": 17281,
+      "name": "Sun-Drenched Daydream",
+      "type": "Song",
+      "year": 2028,
+      "genre": "Oceanus Folk",
+      "notable": false,
+      "roles": [
+        "PerformerOf"
+      ],
+      "upstreamCount": 0,
+      "downstreamCount": 0
+    },
+    {
+      "id": 17272,
+      "name": "Tidal Pop Waves",
+      "type": "Album",
+      "year": 2028,
+      "genre": "Oceanus Folk",
+      "notable": true,
+      "roles": [
+        "LyricistOf",
+        "PerformerOf"
+      ],
+      "upstreamCount": 0,
+      "downstreamCount": 0
+    },
+    {
+      "id": 17231,
+      "name": "Tides of Echos",
+      "type": "Album",
+      "year": 2029,
+      "genre": "Oceanus Folk",
+      "notable": true,
+      "roles": [
+        "LyricistOf"
+      ],
+      "upstreamCount": 2,
+      "downstreamCount": 0
+    },
+    {
+      "id": 17285,
+      "name": "Driftwood Lullaby",
+      "type": "Song",
+      "year": 2030,
+      "genre": "Oceanus Folk",
+      "notable": false,
+      "roles": [
+        "PerformerOf"
+      ],
+      "upstreamCount": 1,
+      "downstreamCount": 0
+    },
+    {
+      "id": 17283,
+      "name": "Heart of the Habitat",
+      "type": "Song",
+      "year": 2030,
+      "genre": "Oceanus Folk",
+      "notable": false,
+      "roles": [
+        "PerformerOf"
+      ],
+      "upstreamCount": 0,
+      "downstreamCount": 0
+    },
+    {
+      "id": 17284,
+      "name": "Reef Rhythm",
+      "type": "Song",
+      "year": 2030,
+      "genre": "Oceanus Folk",
+      "notable": false,
+      "roles": [
+        "PerformerOf"
+      ],
+      "upstreamCount": 0,
+      "downstreamCount": 0
+    },
+    {
+      "id": 17273,
+      "name": "Salty Dreams",
+      "type": "Album",
+      "year": 2030,
+      "genre": "Oceanus Folk",
+      "notable": true,
+      "roles": [
+        "LyricistOf",
+        "PerformerOf"
+      ],
+      "upstreamCount": 2,
+      "downstreamCount": 0
+    },
+    {
+      "id": 17410,
+      "name": "Seashell Serenade",
+      "type": "Song",
+      "year": 2030,
+      "genre": "Oceanus Folk",
+      "notable": true,
+      "roles": [
+        "PerformerOf"
+      ],
+      "upstreamCount": 0,
+      "downstreamCount": 0
+    },
+    {
+      "id": 17252,
+      "name": "Hidden Depths",
+      "type": "Album",
+      "year": 2031,
+      "genre": "Oceanus Folk",
+      "notable": true,
+      "roles": [
+        "LyricistOf"
+      ],
+      "upstreamCount": 0,
+      "downstreamCount": 0
+    },
+    {
+      "id": 16961,
+      "name": "Neon Heartbeat",
+      "type": "Album",
+      "year": 2031,
+      "genre": "Synthwave",
+      "notable": false,
+      "roles": [
+        "LyricistOf"
+      ],
+      "upstreamCount": 0,
+      "downstreamCount": 0
+    },
+    {
+      "id": 17356,
+      "name": "Submerged Sonatas",
+      "type": "Album",
+      "year": 2031,
+      "genre": "Oceanus Folk",
+      "notable": true,
+      "roles": [
+        "LyricistOf",
+        "PerformerOf"
+      ],
+      "upstreamCount": 0,
+      "downstreamCount": 0
+    },
+    {
+      "id": 17350,
+      "name": "Tidesworn Ballads",
+      "type": "Album",
+      "year": 2031,
+      "genre": "Oceanus Folk",
+      "notable": true,
+      "roles": [
+        "LyricistOf",
+        "PerformerOf"
+      ],
+      "upstreamCount": 1,
+      "downstreamCount": 0
+    },
+    {
+      "id": 17286,
+      "name": "Saltwater Hymn",
+      "type": "Song",
+      "year": 2032,
+      "genre": "Oceanus Folk",
+      "notable": false,
+      "roles": [
+        "PerformerOf"
+      ],
+      "upstreamCount": 1,
+      "downstreamCount": 0
+    },
+    {
+      "id": 17274,
+      "name": "The Current & The Chord",
+      "type": "Album",
+      "year": 2032,
+      "genre": "Oceanus Folk",
+      "notable": true,
+      "roles": [
+        "LyricistOf",
+        "PerformerOf"
+      ],
+      "upstreamCount": 0,
+      "downstreamCount": 0
+    },
+    {
+      "id": 16989,
+      "name": "Ballads for the End of Time",
+      "type": "Album",
+      "year": 2033,
+      "genre": "Oceanus Folk",
+      "notable": true,
+      "roles": [
+        "LyricistOf"
+      ],
+      "upstreamCount": 0,
+      "downstreamCount": 0
+    },
+    {
+      "id": 16999,
+      "name": "Melancholy Circuitry",
+      "type": "Album",
+      "year": 2033,
+      "genre": "Americana",
+      "notable": true,
+      "roles": [
+        "LyricistOf"
+      ],
+      "upstreamCount": 1,
+      "downstreamCount": 0
+    },
+    {
+      "id": 17289,
+      "name": "Barnacle Heart",
+      "type": "Song",
+      "year": 2034,
+      "genre": "Oceanus Folk",
+      "notable": false,
+      "roles": [
+        "PerformerOf"
+      ],
+      "upstreamCount": 1,
+      "downstreamCount": 0
+    },
+    {
+      "id": 17275,
+      "name": "Coral Beats",
+      "type": "Album",
+      "year": 2034,
+      "genre": "Oceanus Folk",
+      "notable": true,
+      "roles": [
+        "LyricistOf",
+        "PerformerOf"
+      ],
+      "upstreamCount": 2,
+      "downstreamCount": 0
+    },
+    {
+      "id": 17047,
+      "name": "Drifting Between the Stars and the Sea",
+      "type": "Album",
+      "year": 2034,
+      "genre": "Oceanus Folk",
+      "notable": true,
+      "roles": [
+        "LyricistOf"
+      ],
+      "upstreamCount": 0,
+      "downstreamCount": 0
+    },
+    {
+      "id": 17288,
+      "name": "Into the Current",
+      "type": "Song",
+      "year": 2034,
+      "genre": "Oceanus Folk",
+      "notable": false,
+      "roles": [
+        "PerformerOf"
+      ],
+      "upstreamCount": 0,
+      "downstreamCount": 0
+    },
+    {
+      "id": 17287,
+      "name": "Moon Over the Tide",
+      "type": "Song",
+      "year": 2034,
+      "genre": "Oceanus Folk",
+      "notable": true,
+      "roles": [
+        "PerformerOf"
+      ],
+      "upstreamCount": 2,
+      "downstreamCount": 0
+    },
+    {
+      "id": 17048,
+      "name": "Artificial Sunsets",
+      "type": "Album",
+      "year": 2035,
+      "genre": "Oceanus Folk",
+      "notable": true,
+      "roles": [
+        "LyricistOf"
+      ],
+      "upstreamCount": 0,
+      "downstreamCount": 0
+    },
+    {
+      "id": 17290,
+      "name": "Fog & Fiddle",
+      "type": "Song",
+      "year": 2036,
+      "genre": "Oceanus Folk",
+      "notable": true,
+      "roles": [
+        "PerformerOf"
+      ],
+      "upstreamCount": 2,
+      "downstreamCount": 0
+    },
+    {
+      "id": 17291,
+      "name": "The Fisherman's Prayer",
+      "type": "Song",
+      "year": 2036,
+      "genre": "Oceanus Folk",
+      "notable": false,
+      "roles": [
+        "PerformerOf"
+      ],
+      "upstreamCount": 0,
+      "downstreamCount": 0
+    },
+    {
+      "id": 17276,
+      "name": "Tides & Ballads",
+      "type": "Album",
+      "year": 2036,
+      "genre": "Oceanus Folk",
+      "notable": true,
+      "roles": [
+        "LyricistOf",
+        "PerformerOf"
+      ],
+      "upstreamCount": 0,
+      "downstreamCount": 0
+    },
+    {
+      "id": 17121,
+      "name": "Ballads for the Low Tide",
+      "type": "Album",
+      "year": 2037,
+      "genre": "Oceanus Folk",
+      "notable": true,
+      "roles": [
+        "LyricistOf"
+      ],
+      "upstreamCount": 0,
+      "downstreamCount": 0
+    },
+    {
+      "id": 17049,
+      "name": "Electric Reverie",
+      "type": "Album",
+      "year": 2038,
+      "genre": "Oceanus Folk",
+      "notable": true,
+      "roles": [
+        "LyricistOf"
+      ],
+      "upstreamCount": 2,
+      "downstreamCount": 0
+    },
+    {
+      "id": 17277,
+      "name": "Oceanbound",
+      "type": "Album",
+      "year": 2038,
+      "genre": "Oceanus Folk",
+      "notable": true,
+      "roles": [
+        "LyricistOf",
+        "PerformerOf"
+      ],
+      "upstreamCount": 2,
+      "downstreamCount": 0
+    },
+    {
+      "id": 17292,
+      "name": "Stormsong",
+      "type": "Song",
+      "year": 2038,
+      "genre": "Oceanus Folk",
+      "notable": true,
+      "roles": [
+        "PerformerOf"
+      ],
+      "upstreamCount": 2,
+      "downstreamCount": 0
+    },
+    {
+      "id": 17278,
+      "name": "Echoes of the Deep",
+      "type": "Album",
+      "year": 2040,
+      "genre": "Oceanus Folk",
+      "notable": true,
+      "roles": [
+        "LyricistOf",
+        "PerformerOf"
+      ],
+      "upstreamCount": 0,
+      "downstreamCount": 0
+    },
+    {
+      "id": 17293,
+      "name": "Salt in My Veins",
+      "type": "Song",
+      "year": 2040,
+      "genre": "Oceanus Folk",
+      "notable": false,
+      "roles": [
+        "PerformerOf"
+      ],
+      "upstreamCount": 0,
+      "downstreamCount": 0
+    },
+    {
+      "id": 17294,
+      "name": "The Last Mariner",
+      "type": "Song",
+      "year": 2040,
+      "genre": "Oceanus Folk",
+      "notable": false,
+      "roles": [
+        "PerformerOf"
+      ],
+      "upstreamCount": 0,
+      "downstreamCount": 0
+    }
+  ],
+  "upstream": [
+    {
+      "sourceWork": "Electric Eel Love",
+      "sourceYear": 2028,
+      "sourceGenre": "Oceanus Folk",
+      "edge": "CoverOf",
+      "target": "The Crown We Wear",
+      "targetType": "Song",
+      "targetYear": 2022,
+      "targetGenre": "Indie Rock"
+    },
+    {
+      "sourceWork": "Electric Eel Love",
+      "sourceYear": 2028,
+      "sourceGenre": "Oceanus Folk",
+      "edge": "InStyleOf",
+      "target": "Twelve Bells of Augsburg",
+      "targetType": "Song",
+      "targetYear": 2026,
+      "targetGenre": "Psychedelic Rock"
+    },
+    {
+      "sourceWork": "Driftwood Lullaby",
+      "sourceYear": 2030,
+      "sourceGenre": "Oceanus Folk",
+      "edge": "InStyleOf",
+      "target": "Echoes of Forgotten Light",
+      "targetType": "Song",
+      "targetYear": 2004,
+      "targetGenre": "Alternative Rock"
+    },
+    {
+      "sourceWork": "Saltwater Hymn",
+      "sourceYear": 2032,
+      "sourceGenre": "Oceanus Folk",
+      "edge": "InStyleOf",
+      "target": "Parallel Memories",
+      "targetType": "Song",
+      "targetYear": 2028,
+      "targetGenre": "Dream Pop"
+    },
+    {
+      "sourceWork": "Barnacle Heart",
+      "sourceYear": 2034,
+      "sourceGenre": "Oceanus Folk",
+      "edge": "InStyleOf",
+      "target": "Our Inevitable Path",
+      "targetType": "Song",
+      "targetYear": 2017,
+      "targetGenre": "Indie Folk"
+    },
+    {
+      "sourceWork": "Moon Over the Tide",
+      "sourceYear": 2034,
+      "sourceGenre": "Oceanus Folk",
+      "edge": "LyricalReferenceTo",
+      "target": "Silent Steps in the Forest's Embrace",
+      "targetType": "Song",
+      "targetYear": 2023,
+      "targetGenre": "Avant-Garde Folk"
+    },
+    {
+      "sourceWork": "Moon Over the Tide",
+      "sourceYear": 2034,
+      "sourceGenre": "Oceanus Folk",
+      "edge": "InterpolatesFrom",
+      "target": "Divergent Memories",
+      "targetType": "Song",
+      "targetYear": 2017,
+      "targetGenre": "Indie Folk"
+    },
+    {
+      "sourceWork": "Fog & Fiddle",
+      "sourceYear": 2036,
+      "sourceGenre": "Oceanus Folk",
+      "edge": "InterpolatesFrom",
+      "target": "Coastal Whispers of Biscay",
+      "targetType": "Song",
+      "targetYear": 2031,
+      "targetGenre": "Alternative Rock"
+    },
+    {
+      "sourceWork": "Fog & Fiddle",
+      "sourceYear": 2036,
+      "sourceGenre": "Oceanus Folk",
+      "edge": "InStyleOf",
+      "target": "Provence Aria",
+      "targetType": "Song",
+      "targetYear": 2023,
+      "targetGenre": "Indie Rock"
+    },
+    {
+      "sourceWork": "Stormsong",
+      "sourceYear": 2038,
+      "sourceGenre": "Oceanus Folk",
+      "edge": "DirectlySamples",
+      "target": "Exoskeleton Dissolve",
+      "targetType": "Song",
+      "targetYear": 2020,
+      "targetGenre": "Indie Rock"
+    },
+    {
+      "sourceWork": "Stormsong",
+      "sourceYear": 2038,
+      "sourceGenre": "Oceanus Folk",
+      "edge": "InStyleOf",
+      "target": "When the Bar Lights Go Up",
+      "targetType": "Song",
+      "targetYear": 2000,
+      "targetGenre": "Emo/Pop Punk"
+    },
+    {
+      "sourceWork": "Electric Reverie",
+      "sourceYear": 2038,
+      "sourceGenre": "Oceanus Folk",
+      "edge": "InStyleOf",
+      "target": "Folklore's Heartbeat",
+      "targetType": "Song",
+      "targetYear": 2033,
+      "targetGenre": "Blues Rock"
+    },
+    {
+      "sourceWork": "Electric Reverie",
+      "sourceYear": 2038,
+      "sourceGenre": "Oceanus Folk",
+      "edge": "InterpolatesFrom",
+      "target": "Reflejo Interior",
+      "targetType": "Song",
+      "targetYear": 1983,
+      "targetGenre": "Americana"
+    },
+    {
+      "sourceWork": "Tidesworn Ballads",
+      "sourceYear": 2031,
+      "sourceGenre": "Oceanus Folk",
+      "edge": "CoverOf",
+      "target": "Dreamscape of Judgment",
+      "targetType": "Song",
+      "targetYear": 2023,
+      "targetGenre": "Symphonic Metal"
+    },
+    {
+      "sourceWork": "Tides of Echos",
+      "sourceYear": 2029,
+      "sourceGenre": "Oceanus Folk",
+      "edge": "InterpolatesFrom",
+      "target": "Weathered Miles",
+      "targetType": "Song",
+      "targetYear": 2023,
+      "targetGenre": "Doom Metal"
+    },
+    {
+      "sourceWork": "Tides of Echos",
+      "sourceYear": 2029,
+      "sourceGenre": "Oceanus Folk",
+      "edge": "InStyleOf",
+      "target": "The Long Way Home",
+      "targetType": "Album",
+      "targetYear": 2023,
+      "targetGenre": "Dream Pop"
+    },
+    {
+      "sourceWork": "Melancholy Circuitry",
+      "sourceYear": 2033,
+      "sourceGenre": "Americana",
+      "edge": "CoverOf",
+      "target": "Twilight's Threshold",
+      "targetType": "Song",
+      "targetYear": 2007,
+      "targetGenre": "Synthwave"
+    },
+    {
+      "sourceWork": "The Kelp Forest Canticles",
+      "sourceYear": 2024,
+      "sourceGenre": "Oceanus Folk",
+      "edge": "DirectlySamples",
+      "target": "Hallowed Transaction",
+      "targetType": "Album",
+      "targetYear": 2017,
+      "targetGenre": "Doom Metal"
+    },
+    {
+      "sourceWork": "The Kelp Forest Canticles",
+      "sourceYear": 2024,
+      "sourceGenre": "Oceanus Folk",
+      "edge": "CoverOf",
+      "target": "Für uns alle zusammen",
+      "targetType": "Song",
+      "targetYear": 2017,
+      "targetGenre": "Alternative Rock"
+    },
+    {
+      "sourceWork": "Salt-Kissed Rhymes",
+      "sourceYear": 2026,
+      "sourceGenre": "Oceanus Folk",
+      "edge": "InterpolatesFrom",
+      "target": "Caught in the Cricket Crease",
+      "targetType": "Album",
+      "targetYear": 2014,
+      "targetGenre": "Lo-Fi Electronica"
+    },
+    {
+      "sourceWork": "Salt-Kissed Rhymes",
+      "sourceYear": 2026,
+      "sourceGenre": "Oceanus Folk",
+      "edge": "InStyleOf",
+      "target": "The Void Inside",
+      "targetType": "Song",
+      "targetYear": 2017,
+      "targetGenre": "Dream Pop"
+    },
+    {
+      "sourceWork": "Salty Dreams",
+      "sourceYear": 2030,
+      "sourceGenre": "Oceanus Folk",
+      "edge": "InStyleOf",
+      "target": "Susurros de Pasión",
+      "targetType": "Song",
+      "targetYear": 2004,
+      "targetGenre": "Synthwave"
+    },
+    {
+      "sourceWork": "Salty Dreams",
+      "sourceYear": 2030,
+      "sourceGenre": "Oceanus Folk",
+      "edge": "CoverOf",
+      "target": "Partisan's Lament",
+      "targetType": "Song",
+      "targetYear": 2030,
+      "targetGenre": "Indie Pop"
+    },
+    {
+      "sourceWork": "Coral Beats",
+      "sourceYear": 2034,
+      "sourceGenre": "Oceanus Folk",
+      "edge": "CoverOf",
+      "target": "Harvest Dance at Ler Valley",
+      "targetType": "Song",
+      "targetYear": 2010,
+      "targetGenre": "Psychedelic Rock"
+    },
+    {
+      "sourceWork": "Coral Beats",
+      "sourceYear": 2034,
+      "sourceGenre": "Oceanus Folk",
+      "edge": "InStyleOf",
+      "target": "Sacred Fragments",
+      "targetType": "Song",
+      "targetYear": 2003,
+      "targetGenre": "Synthwave"
+    },
+    {
+      "sourceWork": "Oceanbound",
+      "sourceYear": 2038,
+      "sourceGenre": "Oceanus Folk",
+      "edge": "LyricalReferenceTo",
+      "target": "Bold Without Apology",
+      "targetType": "Song",
+      "targetYear": 2010,
+      "targetGenre": "Indie Rock"
+    },
+    {
+      "sourceWork": "Oceanbound",
+      "sourceYear": 2038,
+      "sourceGenre": "Oceanus Folk",
+      "edge": "LyricalReferenceTo",
+      "target": "Altitude of Mistakes",
+      "targetType": "Song",
+      "targetYear": 2015,
+      "targetGenre": "Americana"
+    },
+    {
+      "sourceWork": "High Tide Heartbeat",
+      "sourceYear": 2028,
+      "sourceGenre": "Oceanus Folk",
+      "edge": "InterpolatesFrom",
+      "target": "Addicted to Your Heartache",
+      "targetType": "Album",
+      "targetYear": 2004,
+      "targetGenre": "Southern Gothic Rock"
+    },
+    {
+      "sourceWork": "Sailor Shift",
+      "sourceYear": null,
+      "sourceGenre": null,
+      "edge": "DirectlySamples",
+      "target": "Ivy Echos",
+      "targetType": "MusicalGroup",
+      "targetYear": null,
+      "targetGenre": null
+    },
+    {
+      "sourceWork": "Sailor Shift",
+      "sourceYear": null,
+      "sourceGenre": null,
+      "edge": "InStyleOf",
+      "target": "The Saltwater Weavers",
+      "targetType": "MusicalGroup",
+      "targetYear": null,
+      "targetGenre": null
+    },
+    {
+      "sourceWork": "Sailor Shift",
+      "sourceYear": null,
+      "sourceGenre": null,
+      "edge": "LyricalReferenceTo",
+      "target": "Drowned Harbor",
+      "targetType": "MusicalGroup",
+      "targetYear": null,
+      "targetGenre": null
+    },
+    {
+      "sourceWork": "Sailor Shift",
+      "sourceYear": null,
+      "sourceGenre": null,
+      "edge": "InStyleOf",
+      "target": "The Fiddle & The Fjord",
+      "targetType": "MusicalGroup",
+      "targetYear": null,
+      "targetGenre": null
+    }
+  ],
+  "topInfluencers": [
+    {
+      "id": 14934,
+      "name": "Miss Jennifer Williams",
+      "type": "Person",
+      "count": 1
+    },
+    {
+      "id": 14935,
+      "name": "William Robinson",
+      "type": "Person",
+      "count": 1
+    },
+    {
+      "id": 14936,
+      "name": "Judy Yang",
+      "type": "Person",
+      "count": 1
+    },
+    {
+      "id": 14937,
+      "name": "Joanna Avery",
+      "type": "Person",
+      "count": 1
+    },
+    {
+      "id": 14938,
+      "name": "Molly Gonzalez",
+      "type": "Person",
+      "count": 1
+    },
+    {
+      "id": 2705,
+      "name": "Jeremiah Love",
+      "type": "Person",
+      "count": 1
+    },
+    {
+      "id": 2706,
+      "name": "Zachary Francis",
+      "type": "Person",
+      "count": 1
+    },
+    {
+      "id": 2707,
+      "name": "Robert Woods",
+      "type": "Person",
+      "count": 1
+    },
+    {
+      "id": 8208,
+      "name": "Igor Dyś",
+      "type": "Person",
+      "count": 1
+    },
+    {
+      "id": 10904,
+      "name": "Ping Jin",
+      "type": "Person",
+      "count": 1
+    },
+    {
+      "id": 10905,
+      "name": "Tao Wen",
+      "type": "Person",
+      "count": 1
+    },
+    {
+      "id": 10906,
+      "name": "Guiying Ren",
+      "type": "Person",
+      "count": 1
+    },
+    {
+      "id": 10907,
+      "name": "Lei Shi",
+      "type": "Person",
+      "count": 1
+    },
+    {
+      "id": 10908,
+      "name": "Wei Liang",
+      "type": "Person",
+      "count": 1
+    },
+    {
+      "id": 5575,
+      "name": "Shannon Harvey",
+      "type": "Person",
+      "count": 1
+    },
+    {
+      "id": 8880,
+      "name": "Tao Gao",
+      "type": "Person",
+      "count": 1
+    },
+    {
+      "id": 13590,
+      "name": "Wei Zhao",
+      "type": "Person",
+      "count": 1
+    },
+    {
+      "id": 11255,
+      "name": "Joshua Taylor",
+      "type": "Person",
+      "count": 1
+    }
+  ],
+  "collaborators": [
+    {
+      "id": 17260,
+      "name": "Ivy Echos",
+      "type": "MusicalGroup",
+      "count": 11,
+      "roles": {
+        "PerformerOf": 11
+      }
+    },
+    {
+      "id": 17256,
+      "name": "Maya Jensen",
+      "type": "Person",
+      "count": 4,
+      "roles": {
+        "ComposerOf": 4
+      }
+    },
+    {
+      "id": 17041,
+      "name": "Arlo Sterling",
+      "type": "Person",
+      "count": 3,
+      "roles": {
+        "LyricistOf": 3
+      }
+    },
+    {
+      "id": 17042,
+      "name": "Lyra Blaze",
+      "type": "Person",
+      "count": 3,
+      "roles": {
+        "ComposerOf": 3
+      }
+    },
+    {
+      "id": 17043,
+      "name": "Orion Cruz",
+      "type": "Person",
+      "count": 3,
+      "roles": {
+        "ComposerOf": 3
+      }
+    },
+    {
+      "id": 17044,
+      "name": "Elara May",
+      "type": "Person",
+      "count": 3,
+      "roles": {
+        "ComposerOf": 3
+      }
+    },
+    {
+      "id": 17045,
+      "name": "Cassian Rae",
+      "type": "Person",
+      "count": 3,
+      "roles": {
+        "ComposerOf": 3
+      }
+    },
+    {
+      "id": 17046,
+      "name": "The Brine Choir",
+      "type": "MusicalGroup",
+      "count": 3,
+      "roles": {
+        "PerformerOf": 3
+      }
+    },
+    {
+      "id": 17349,
+      "name": "Bea Azure",
+      "type": "Person",
+      "count": 3,
+      "roles": {
+        "PerformerOf": 2,
+        "LyricistOf": 1
+      }
+    },
+    {
+      "id": 17355,
+      "name": "Kael Storm",
+      "type": "Person",
+      "count": 3,
+      "roles": {
+        "PerformerOf": 2,
+        "ComposerOf": 1
+      }
+    },
+    {
+      "id": 17257,
+      "name": "Lila \"Lilly\" Hartman",
+      "type": "Person",
+      "count": 3,
+      "roles": {
+        "ComposerOf": 3
+      }
+    },
+    {
+      "id": 17258,
+      "name": "Jade Thompson",
+      "type": "Person",
+      "count": 3,
+      "roles": {
+        "ComposerOf": 3
+      }
+    },
+    {
+      "id": 17259,
+      "name": "Sophie Ramirez",
+      "type": "Person",
+      "count": 3,
+      "roles": {
+        "LyricistOf": 3
+      }
+    },
+    {
+      "id": 17226,
+      "name": "Kai Reynolds",
+      "type": "Person",
+      "count": 2,
+      "roles": {
+        "PerformerOf": 1,
+        "LyricistOf": 1
+      }
+    },
+    {
+      "id": 17164,
+      "name": "Rusty Riggins",
+      "type": "Person",
+      "count": 2,
+      "roles": {
+        "LyricistOf": 2
+      }
+    },
+    {
+      "id": 17189,
+      "name": "Ewan MacCrae",
+      "type": "Person",
+      "count": 2,
+      "roles": {
+        "LyricistOf": 2
+      }
+    },
+    {
+      "id": 17191,
+      "name": "Freya Lindholm",
+      "type": "Person",
+      "count": 2,
+      "roles": {
+        "ComposerOf": 2
+      }
+    },
+    {
+      "id": 16958,
+      "name": "Zane Cruz",
+      "type": "Person",
+      "count": 1,
+      "roles": {
+        "LyricistOf": 1
+      }
+    },
+    {
+      "id": 16959,
+      "name": "Iris Moon",
+      "type": "Person",
+      "count": 1,
+      "roles": {
+        "ComposerOf": 1
+      }
+    },
+    {
+      "id": 16960,
+      "name": "Violet Engines",
+      "type": "MusicalGroup",
+      "count": 1,
+      "roles": {
+        "PerformerOf": 1
+      }
+    },
+    {
+      "id": 17227,
+      "name": "Aiden Harper",
+      "type": "Person",
+      "count": 1,
+      "roles": {
+        "LyricistOf": 1
+      }
+    },
+    {
+      "id": 17228,
+      "name": "Finn Morgan",
+      "type": "Person",
+      "count": 1,
+      "roles": {
+        "LyricistOf": 1
+      }
+    },
+    {
+      "id": 17229,
+      "name": "Skylar Brooks",
+      "type": "Person",
+      "count": 1,
+      "roles": {
+        "LyricistOf": 1
+      }
+    },
+    {
+      "id": 17230,
+      "name": "The Wave Riders",
+      "type": "MusicalGroup",
+      "count": 1,
+      "roles": {
+        "PerformerOf": 1
+      }
+    }
+  ],
+  "directlyInfluencedActors": [
+    {
+      "id": 17022,
+      "name": "Cassette Future",
+      "type": "MusicalGroup",
+      "edge": "InStyleOf"
+    },
+    {
+      "id": 17032,
+      "name": "Silver Veil",
+      "type": "MusicalGroup",
+      "edge": "LyricalReferenceTo"
+    },
+    {
+      "id": 17063,
+      "name": "The Phantom Operators",
+      "type": "MusicalGroup",
+      "edge": "InterpolatesFrom"
+    },
+    {
+      "id": 17110,
+      "name": "The Hollow Monarchs",
+      "type": "MusicalGroup",
+      "edge": "InStyleOf"
+    },
+    {
+      "id": 17126,
+      "name": "Seraphina Vale",
+      "type": "Person",
+      "edge": "LyricalReferenceTo"
+    },
+    {
+      "id": 17155,
+      "name": "Jaye Finch",
+      "type": "Person",
+      "edge": "InterpolatesFrom"
+    },
+    {
+      "id": 17361,
+      "name": "Copper Canyon Ghosts",
+      "type": "MusicalGroup",
+      "edge": "DirectlySamples"
+    }
+  ],
+  "actorWorks": [
+    {
+      "actor": "Jaye Finch",
+      "actorId": 17155,
+      "roles": [
+        "PerformerOf",
+        "LyricistOf"
+      ],
+      "work": "City Lights & Cigarette Dreams",
+      "workId": 17156,
+      "year": 2031,
+      "genre": "Synthpop",
+      "notable": true
+    },
+    {
+      "actor": "Jaye Finch",
+      "actorId": 17155,
+      "roles": [
+        "PerformerOf"
+      ],
+      "work": "Melancholy Machine",
+      "workId": 17160,
+      "year": 2031,
+      "genre": "Synthpop",
+      "notable": false
+    },
+    {
+      "actor": "Jaye Finch",
+      "actorId": 17155,
+      "roles": [
+        "PerformerOf"
+      ],
+      "work": "Streetlights and Synthesizers",
+      "workId": 17159,
+      "year": 2031,
+      "genre": "Synthpop",
+      "notable": false
+    },
+    {
+      "actor": "Silver Veil",
+      "actorId": 17032,
+      "roles": [
+        "PerformerOf"
+      ],
+      "work": "Horizon Line Blur",
+      "workId": 17033,
+      "year": 2031,
+      "genre": "Indie Pop",
+      "notable": true
+    },
+    {
+      "actor": "Silver Veil",
+      "actorId": 17032,
+      "roles": [
+        "PerformerOf"
+      ],
+      "work": "Summer’s End (Forever)",
+      "workId": 17036,
+      "year": 2031,
+      "genre": "Indie Pop",
+      "notable": true
+    },
+    {
+      "actor": "The Hollow Monarchs",
+      "actorId": 17110,
+      "roles": [
+        "PerformerOf"
+      ],
+      "work": "Echoes in the Barren Lands",
+      "workId": 17115,
+      "year": 2031,
+      "genre": "Post-Apocalyptic Folk",
+      "notable": true
+    },
+    {
+      "actor": "The Hollow Monarchs",
+      "actorId": 17110,
+      "roles": [
+        "PerformerOf"
+      ],
+      "work": "Embers & Echoes",
+      "workId": 17112,
+      "year": 2031,
+      "genre": "Post-Apocalyptic Folk",
+      "notable": true
+    },
+    {
+      "actor": "The Hollow Monarchs",
+      "actorId": 17110,
+      "roles": [
+        "PerformerOf"
+      ],
+      "work": "Smoke on the Horizon",
+      "workId": 17114,
+      "year": 2031,
+      "genre": "Post-Apocalyptic Folk",
+      "notable": false
+    },
+    {
+      "actor": "Cassette Future",
+      "actorId": 17022,
+      "roles": [
+        "PerformerOf"
+      ],
+      "work": "Dusty Frequencies",
+      "workId": 17025,
+      "year": 2032,
+      "genre": "Lo-Fi Electronica",
+      "notable": false
+    },
+    {
+      "actor": "Cassette Future",
+      "actorId": 17022,
+      "roles": [
+        "PerformerOf"
+      ],
+      "work": "Magnetized Nostalgia",
+      "workId": 17023,
+      "year": 2032,
+      "genre": "Lo-Fi Electronica",
+      "notable": true
+    },
+    {
+      "actor": "Jaye Finch",
+      "actorId": 17155,
+      "roles": [
+        "PerformerOf"
+      ],
+      "work": "Glass Towers, Broken Hearts",
+      "workId": 17161,
+      "year": 2032,
+      "genre": "Synthpop",
+      "notable": true
+    },
+    {
+      "actor": "Jaye Finch",
+      "actorId": 17155,
+      "roles": [
+        "PerformerOf",
+        "LyricistOf"
+      ],
+      "work": "Infinite Detour",
+      "workId": 17157,
+      "year": 2032,
+      "genre": "Synthpop",
+      "notable": true
+    },
+    {
+      "actor": "Jaye Finch",
+      "actorId": 17155,
+      "roles": [
+        "PerformerOf"
+      ],
+      "work": "Electric Afterglow",
+      "workId": 17162,
+      "year": 2033,
+      "genre": "Synthpop",
+      "notable": true
+    },
+    {
+      "actor": "Jaye Finch",
+      "actorId": 17155,
+      "roles": [
+        "PerformerOf",
+        "LyricistOf"
+      ],
+      "work": "Synthetic Daydreams",
+      "workId": 17158,
+      "year": 2033,
+      "genre": "Synthpop",
+      "notable": true
+    },
+    {
+      "actor": "Jaye Finch",
+      "actorId": 17155,
+      "roles": [
+        "PerformerOf"
+      ],
+      "work": "The City Never Sleeps, But We Do",
+      "workId": 17163,
+      "year": 2033,
+      "genre": "Synthpop",
+      "notable": false
+    },
+    {
+      "actor": "Seraphina Vale",
+      "actorId": 17126,
+      "roles": [
+        "PerformerOf",
+        "LyricistOf"
+      ],
+      "work": "The Silence Between Us",
+      "workId": 17129,
+      "year": 2033,
+      "genre": "Avant-Garde Folk",
+      "notable": false
+    },
+    {
+      "actor": "Seraphina Vale",
+      "actorId": 17126,
+      "roles": [
+        "PerformerOf"
+      ],
+      "work": "Voices in the Timberline",
+      "workId": 17131,
+      "year": 2033,
+      "genre": "Avant-Garde Folk",
+      "notable": true
+    },
+    {
+      "actor": "Silver Veil",
+      "actorId": 17032,
+      "roles": [
+        "PerformerOf"
+      ],
+      "work": "Heartbreak in 4K",
+      "workId": 17034,
+      "year": 2033,
+      "genre": "Indie Pop",
+      "notable": false
+    },
+    {
+      "actor": "Silver Veil",
+      "actorId": 17032,
+      "roles": [
+        "PerformerOf"
+      ],
+      "work": "Paper Planes and Daydreams",
+      "workId": 17037,
+      "year": 2033,
+      "genre": "Indie Pop",
+      "notable": false
+    },
+    {
+      "actor": "Cassette Future",
+      "actorId": 17022,
+      "roles": [
+        "PerformerOf"
+      ],
+      "work": "AM Radio Ghosts",
+      "workId": 17026,
+      "year": 2034,
+      "genre": "Lo-Fi Electronica",
+      "notable": true
+    },
+    {
+      "actor": "Cassette Future",
+      "actorId": 17022,
+      "roles": [
+        "PerformerOf"
+      ],
+      "work": "Betamax Dreams",
+      "workId": 17027,
+      "year": 2034,
+      "genre": "Lo-Fi Electronica",
+      "notable": true
+    },
+    {
+      "actor": "Cassette Future",
+      "actorId": 17022,
+      "roles": [
+        "PerformerOf"
+      ],
+      "work": "Midnight Static",
+      "workId": 17024,
+      "year": 2034,
+      "genre": "Lo-Fi Electronica",
+      "notable": true
+    },
+    {
+      "actor": "Cassette Future",
+      "actorId": 17022,
+      "roles": [
+        "PerformerOf"
+      ],
+      "work": "Neon Memory Glitch",
+      "workId": 17028,
+      "year": 2034,
+      "genre": "Lo-Fi Electronica",
+      "notable": false
+    },
+    {
+      "actor": "Cassette Future",
+      "actorId": 17022,
+      "roles": [
+        "PerformerOf"
+      ],
+      "work": "Pixel Heartache",
+      "workId": 17029,
+      "year": 2034,
+      "genre": "Lo-Fi Electronica",
+      "notable": false
+    },
+    {
+      "actor": "Copper Canyon Ghosts",
+      "actorId": 17361,
+      "roles": [
+        "PerformerOf"
+      ],
+      "work": "Canyon Echoes, Ocean Dreams",
+      "workId": 17366,
+      "year": 2034,
+      "genre": "Oceanus Folk",
+      "notable": true
+    },
+    {
+      "actor": "Copper Canyon Ghosts",
+      "actorId": 17361,
+      "roles": [
+        "PerformerOf"
+      ],
+      "work": "Crimson Cliffs Awakening",
+      "workId": 17364,
+      "year": 2034,
+      "genre": "Oceanus Folk",
+      "notable": true
+    },
+    {
+      "actor": "Copper Canyon Ghosts",
+      "actorId": 17361,
+      "roles": [
+        "PerformerOf"
+      ],
+      "work": "Salt-Stained Letters",
+      "workId": 17365,
+      "year": 2034,
+      "genre": "Oceanus Folk",
+      "notable": true
+    },
+    {
+      "actor": "Copper Canyon Ghosts",
+      "actorId": 17361,
+      "roles": [
+        "PerformerOf"
+      ],
+      "work": "Tide-Worn Tales",
+      "workId": 17362,
+      "year": 2034,
+      "genre": "Oceanus Folk",
+      "notable": true
+    },
+    {
+      "actor": "The Hollow Monarchs",
+      "actorId": 17110,
+      "roles": [
+        "PerformerOf"
+      ],
+      "work": "Forgotten Names, Fading Faces",
+      "workId": 17116,
+      "year": 2034,
+      "genre": "Post-Apocalyptic Folk",
+      "notable": false
+    },
+    {
+      "actor": "The Hollow Monarchs",
+      "actorId": 17110,
+      "roles": [
+        "PerformerOf"
+      ],
+      "work": "Kingdoms of Dust",
+      "workId": 17111,
+      "year": 2034,
+      "genre": "Post-Apocalyptic Folk",
+      "notable": true
+    },
+    {
+      "actor": "The Phantom Operators",
+      "actorId": 17063,
+      "roles": [
+        "PerformerOf"
+      ],
+      "work": "Codebreaker’s Waltz",
+      "workId": 17066,
+      "year": 2034,
+      "genre": "Jazz Surf Rock",
+      "notable": true
+    },
+    {
+      "actor": "The Phantom Operators",
+      "actorId": 17063,
+      "roles": [
+        "PerformerOf"
+      ],
+      "work": "Secret Frequencies",
+      "workId": 17064,
+      "year": 2034,
+      "genre": "Jazz Surf Rock",
+      "notable": false
+    },
+    {
+      "actor": "Copper Canyon Ghosts",
+      "actorId": 17361,
+      "roles": [
+        "PerformerOf"
+      ],
+      "work": "Shadows in Smuggler's Cove",
+      "workId": 17368,
+      "year": 2035,
+      "genre": "Oceanus Folk",
+      "notable": true
+    },
+    {
+      "actor": "Copper Canyon Ghosts",
+      "actorId": 17361,
+      "roles": [
+        "PerformerOf"
+      ],
+      "work": "The Cartographer's Curse",
+      "workId": 17367,
+      "year": 2035,
+      "genre": "Oceanus Folk",
+      "notable": true
+    },
+    {
+      "actor": "Copper Canyon Ghosts",
+      "actorId": 17361,
+      "roles": [
+        "PerformerOf"
+      ],
+      "work": "The Sunken Compass",
+      "workId": 17363,
+      "year": 2035,
+      "genre": "Oceanus Folk",
+      "notable": true
+    },
+    {
+      "actor": "Seraphina Vale",
+      "actorId": 17126,
+      "roles": [
+        "PerformerOf"
+      ],
+      "work": "Howl to the Hollow Moon",
+      "workId": 17130,
+      "year": 2035,
+      "genre": "Avant-Garde Folk",
+      "notable": false
+    },
+    {
+      "actor": "Seraphina Vale",
+      "actorId": 17126,
+      "roles": [
+        "PerformerOf",
+        "LyricistOf"
+      ],
+      "work": "Rituals of the Unseen",
+      "workId": 17127,
+      "year": 2035,
+      "genre": "Avant-Garde Folk",
+      "notable": true
+    },
+    {
+      "actor": "Seraphina Vale",
+      "actorId": 17126,
+      "roles": [
+        "PerformerOf"
+      ],
+      "work": "The Dance of the Forgotten",
+      "workId": 17134,
+      "year": 2035,
+      "genre": "Avant-Garde Folk",
+      "notable": true
+    },
+    {
+      "actor": "Silver Veil",
+      "actorId": 17032,
+      "roles": [
+        "PerformerOf"
+      ],
+      "work": "A Letter Never Sent",
+      "workId": 17039,
+      "year": 2035,
+      "genre": "Indie Pop",
+      "notable": false
+    },
+    {
+      "actor": "Silver Veil",
+      "actorId": 17032,
+      "roles": [
+        "PerformerOf"
+      ],
+      "work": "Fading Footsteps in the Sand",
+      "workId": 17040,
+      "year": 2035,
+      "genre": "Indie Pop",
+      "notable": false
+    },
+    {
+      "actor": "Silver Veil",
+      "actorId": 17032,
+      "roles": [
+        "PerformerOf"
+      ],
+      "work": "Nocturnal Alibi",
+      "workId": 17035,
+      "year": 2035,
+      "genre": "Indie Pop",
+      "notable": true
+    },
+    {
+      "actor": "Silver Veil",
+      "actorId": 17032,
+      "roles": [
+        "PerformerOf"
+      ],
+      "work": "Skyline Glow",
+      "workId": 17038,
+      "year": 2035,
+      "genre": "Indie Pop",
+      "notable": false
+    },
+    {
+      "actor": "The Hollow Monarchs",
+      "actorId": 17110,
+      "roles": [
+        "PerformerOf"
+      ],
+      "work": "Burn After Listening",
+      "workId": 17113,
+      "year": 2035,
+      "genre": "Post-Apocalyptic Folk",
+      "notable": true
+    },
+    {
+      "actor": "The Hollow Monarchs",
+      "actorId": 17110,
+      "roles": [
+        "PerformerOf"
+      ],
+      "work": "Farewell to the Fading Sun",
+      "workId": 17117,
+      "year": 2035,
+      "genre": "Post-Apocalyptic Folk",
+      "notable": true
+    },
+    {
+      "actor": "The Phantom Operators",
+      "actorId": 17063,
+      "roles": [
+        "PerformerOf"
+      ],
+      "work": "Classified Groove",
+      "workId": 17068,
+      "year": 2036,
+      "genre": "Jazz Surf Rock",
+      "notable": true
+    },
+    {
+      "actor": "The Phantom Operators",
+      "actorId": 17063,
+      "roles": [
+        "PerformerOf"
+      ],
+      "work": "The Algorithm of Love",
+      "workId": 17065,
+      "year": 2036,
+      "genre": "Jazz Surf Rock",
+      "notable": false
+    },
+    {
+      "actor": "The Phantom Operators",
+      "actorId": 17063,
+      "roles": [
+        "PerformerOf"
+      ],
+      "work": "The Getaway Route",
+      "workId": 17067,
+      "year": 2036,
+      "genre": "Jazz Surf Rock",
+      "notable": true
+    },
+    {
+      "actor": "Seraphina Vale",
+      "actorId": 17126,
+      "roles": [
+        "PerformerOf"
+      ],
+      "work": "Ancestral Echoes",
+      "workId": 17133,
+      "year": 2039,
+      "genre": "Avant-Garde Folk",
+      "notable": true
+    },
+    {
+      "actor": "Seraphina Vale",
+      "actorId": 17126,
+      "roles": [
+        "PerformerOf",
+        "LyricistOf"
+      ],
+      "work": "Doomscrolling Forever",
+      "workId": 17128,
+      "year": 2039,
+      "genre": "Avant-Garde Folk",
+      "notable": false
+    },
+    {
+      "actor": "Seraphina Vale",
+      "actorId": 17126,
+      "roles": [
+        "PerformerOf"
+      ],
+      "work": "When the Wind Remembers",
+      "workId": 17132,
+      "year": 2039,
+      "genre": "Avant-Garde Folk",
+      "notable": false
+    }
+  ],
+  "downstreamGenres": [
+    {
+      "genre": "Synthpop",
+      "count": 8
+    },
+    {
+      "genre": "Indie Pop",
+      "count": 8
+    },
+    {
+      "genre": "Avant-Garde Folk",
+      "count": 8
+    },
+    {
+      "genre": "Post-Apocalyptic Folk",
+      "count": 7
+    },
+    {
+      "genre": "Lo-Fi Electronica",
+      "count": 7
+    },
+    {
+      "genre": "Oceanus Folk",
+      "count": 7
+    },
+    {
+      "genre": "Jazz Surf Rock",
+      "count": 5
+    }
+  ],
+  "downstreamYears": [
+    {
+      "year": 2031,
+      "count": 8
+    },
+    {
+      "year": 2032,
+      "count": 4
+    },
+    {
+      "year": 2033,
+      "count": 7
+    },
+    {
+      "year": 2034,
+      "count": 13
+    },
+    {
+      "year": 2035,
+      "count": 12
+    },
+    {
+      "year": 2036,
+      "count": 3
+    },
+    {
+      "year": 2039,
+      "count": 3
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VAST Challenge 2025 MC1</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b0b22;
+      --panel: #151338;
+      --ink: #f5f7ff;
+      --muted: #b7bad6;
+      --line: rgba(255,255,255,.16);
+      --cyan: #37d8ff;
+      --magenta: #f02cf0;
+      --amber: #ffb347;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Inter, "Segoe UI", Arial, sans-serif;
+      background: radial-gradient(circle at 20% 0%, rgba(240,44,240,.22), transparent 32%),
+                  radial-gradient(circle at 80% 20%, rgba(55,216,255,.18), transparent 34%),
+                  var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+    }
+    main { max-width: 1120px; margin: 0 auto; padding: 56px 24px 72px; }
+    h1 { margin: 0 0 10px; font-size: 44px; line-height: 1.05; }
+    h2 { margin: 0 0 12px; font-size: 22px; }
+    p { color: var(--muted); margin: 0; }
+    a { color: inherit; text-decoration: none; }
+    .hero { padding: 28px 0 34px; border-bottom: 1px solid var(--line); }
+    .tag { color: var(--cyan); font-weight: 700; letter-spacing: .08em; text-transform: uppercase; font-size: 13px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      margin-top: 28px;
+    }
+    .card {
+      background: linear-gradient(145deg, rgba(21,19,56,.92), rgba(18,14,48,.74));
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 22px;
+      min-height: 230px;
+      box-shadow: 0 20px 70px rgba(0,0,0,.24);
+    }
+    .card strong { display: block; color: var(--ink); margin-bottom: 8px; }
+    .links { display: grid; gap: 10px; margin-top: 18px; }
+    .links a {
+      display: block;
+      padding: 10px 12px;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      color: var(--ink);
+      background: rgba(255,255,255,.04);
+    }
+    .links a:hover { border-color: var(--cyan); }
+    .section { margin-top: 34px; }
+    .quick {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      margin-top: 18px;
+    }
+    code {
+      display: block;
+      white-space: pre-wrap;
+      padding: 16px;
+      border-radius: 8px;
+      background: rgba(0,0,0,.28);
+      border: 1px solid var(--line);
+      color: #d7f7ff;
+    }
+    @media (max-width: 900px) {
+      .grid, .quick { grid-template-columns: 1fr; }
+      h1 { font-size: 34px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="hero">
+      <div class="tag">VAST Challenge 2025 · Mini-Challenge 1</div>
+      <h1>Oceanus Folk: Then and Now</h1>
+      <p>Knowledge-graph visual analytics for Sailor Shift's career, Oceanus Folk diffusion, and future-star prediction.</p>
+    </section>
+
+    <section class="grid" aria-label="Question dashboards">
+      <article class="card">
+        <h2>Q1 · Sailor Portrait</h2>
+        <p>Influence sources, collaboration network, and downstream community impact.</p>
+        <nav class="links">
+          <a href="questions/q1/outputs/html/Sailor%20Shift%20Q1%20Interactive.html">Open Q1 Interactive</a>
+          <a href="questions/q1/outputs/html/Sailor%20Shift%20Q1%203D%20Command%20Center.html">Open Q1 3D Dashboard</a>
+          <a href="questions/q1/README.md">Read Q1 README</a>
+        </nav>
+      </article>
+
+      <article class="card">
+        <h2>Q2 · Genre Diffusion</h2>
+        <p>Temporal bursts, most influenced genres/artists, and reverse inspiration into Oceanus Folk.</p>
+        <nav class="links">
+          <a href="questions/q2/q2_a_temporal_diffusion/output/task2-1_influence_timeline.html">Q2-a Timeline</a>
+          <a href="questions/q2/q2_b_genres_and_artists/output/task2-2_oceanus_influence.html">Q2-b Genres & Artists</a>
+          <a href="questions/q2/q2_c_oceanus_evolution/output/task2-3_sunburst.html">Q2-c Evolution</a>
+        </nav>
+      </article>
+
+      <article class="card">
+        <h2>Q3 · Stars & Prediction</h2>
+        <p>Representative artist trajectories and future Oceanus Folk new-star ranking.</p>
+        <nav class="links">
+          <a href="questions/q3/q3_a_artist_career_patterns/output/top3_person_dashboard.html">Open Q3 Dashboard</a>
+          <a href="questions/q3/q3_b_future_star_prediction/README.md">Prediction Model</a>
+          <a href="questions/q3/README.md">Read Q3 README</a>
+        </nav>
+      </article>
+    </section>
+
+    <section class="section">
+      <h2>Run Locally</h2>
+      <div class="quick">
+        <code>python -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt</code>
+        <code>python run_all.py</code>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Project Documents</h2>
+      <nav class="links">
+        <a href="docs/project_summary.md">Project Summary</a>
+        <a href="submission/README.md">Submission Checklist</a>
+        <a href="README.md">Repository README</a>
+      </nav>
+    </section>
+  </main>
+</body>
+</html>

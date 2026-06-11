@@ -1,0 +1,351 @@
+source_genre,target_genre,count
+Indie Folk,outgoing_to,82
+Indie Folk,Post-Apocalyptic Folk,3
+Indie Folk,Doom Metal,122
+Indie Folk,Psychedelic Rock,8
+Indie Folk,Indie Folk,114
+Indie Folk,Jazz Surf Rock,3
+Indie Folk,incoming_from_oceanus,31
+Indie Folk,Symphonic Metal,10
+Indie Folk,Dream Pop,49
+Indie Folk,Synthwave,44
+Indie Folk,Indie Pop,1
+Indie Folk,Space Rock,1
+Indie Folk,Desert Rock,11
+Indie Folk,Americana,16
+Indie Folk,Alternative Rock,10
+Indie Folk,Synthpop,5
+Indie Folk,Indie Rock,9
+Indie Folk,Darkwave,4
+Indie Folk,Emo/Pop Punk,3
+Indie Folk,Southern Gothic Rock,4
+Lo-Fi Electronica,Lo-Fi Electronica,341
+Lo-Fi Electronica,Synthwave,5
+Lo-Fi Electronica,Indie Pop,7
+Lo-Fi Electronica,Alternative Rock,1
+Lo-Fi Electronica,Dream Pop,3
+Lo-Fi Electronica,Indie Rock,2
+Lo-Fi Electronica,Avant-Garde Folk,5
+Lo-Fi Electronica,Southern Gothic Rock,8
+Lo-Fi Electronica,Emo/Pop Punk,3
+Lo-Fi Electronica,Blues Rock,2
+Lo-Fi Electronica,Speed Metal,3
+Lo-Fi Electronica,Psychedelic Rock,1
+Lo-Fi Electronica,outgoing_to,1
+Darkwave,Darkwave,60
+Darkwave,Indie Rock,10
+Darkwave,Dream Pop,19
+Darkwave,Synthwave,13
+Darkwave,Symphonic Metal,4
+Darkwave,Post-Apocalyptic Folk,3
+Darkwave,Jazz Surf Rock,1
+Darkwave,Doom Metal,12
+Darkwave,Desert Rock,3
+Darkwave,Indie Folk,8
+Darkwave,Psychedelic Rock,3
+Darkwave,Space Rock,5
+Darkwave,incoming_from_oceanus,2
+Darkwave,Alternative Rock,1
+Darkwave,Indie Pop,1
+Darkwave,Emo/Pop Punk,1
+Speed Metal,Speed Metal,114
+Speed Metal,Blues Rock,1
+Speed Metal,Lo-Fi Electronica,2
+Speed Metal,Synthpop,1
+Speed Metal,Southern Gothic Rock,6
+Speed Metal,Indie Folk,1
+Speed Metal,incoming_from_oceanus,1
+Speed Metal,Dream Pop,1
+Blues Rock,Blues Rock,37
+Blues Rock,Southern Gothic Rock,31
+Blues Rock,Alternative Rock,4
+Blues Rock,Indie Folk,1
+Blues Rock,Indie Pop,19
+Blues Rock,Avant-Garde Folk,2
+Blues Rock,Emo/Pop Punk,7
+Blues Rock,Dream Pop,2
+Blues Rock,Symphonic Metal,1
+Blues Rock,Doom Metal,3
+Blues Rock,Synthwave,1
+Blues Rock,Indie Rock,2
+Blues Rock,outgoing_to,3
+Blues Rock,Space Rock,1
+Blues Rock,Desert Rock,1
+Alternative Rock,Alternative Rock,102
+Alternative Rock,Southern Gothic Rock,40
+Alternative Rock,Indie Pop,19
+Alternative Rock,Indie Rock,7
+Alternative Rock,Emo/Pop Punk,9
+Alternative Rock,Dream Pop,44
+Alternative Rock,Darkwave,2
+Alternative Rock,Synthwave,19
+Alternative Rock,Blues Rock,14
+Alternative Rock,Speed Metal,17
+Alternative Rock,Indie Folk,10
+Alternative Rock,Doom Metal,5
+Alternative Rock,Americana,2
+Alternative Rock,Symphonic Metal,2
+Alternative Rock,Jazz Surf Rock,7
+Alternative Rock,Avant-Garde Folk,13
+Alternative Rock,Lo-Fi Electronica,8
+Alternative Rock,incoming_from_oceanus,2
+Alternative Rock,Desert Rock,1
+Alternative Rock,Psychedelic Rock,2
+Alternative Rock,outgoing_to,5
+Americana,Indie Folk,27
+Americana,Doom Metal,37
+Americana,Americana,25
+Americana,Dream Pop,18
+Americana,Symphonic Metal,6
+Americana,Psychedelic Rock,7
+Americana,Synthpop,3
+Americana,Desert Rock,4
+Americana,Synthwave,16
+Americana,incoming_from_oceanus,10
+Americana,Indie Rock,8
+Americana,Darkwave,3
+Americana,Space Rock,3
+Americana,Jazz Surf Rock,2
+Americana,Post-Apocalyptic Folk,1
+Americana,outgoing_to,4
+Doom Metal,Dream Pop,16
+Doom Metal,Indie Folk,53
+Doom Metal,Doom Metal,168
+Doom Metal,Post-Apocalyptic Folk,4
+Doom Metal,Desert Rock,11
+Doom Metal,Jazz Surf Rock,4
+Doom Metal,Psychedelic Rock,7
+Doom Metal,Synthwave,38
+Doom Metal,Symphonic Metal,4
+Doom Metal,Indie Rock,35
+Doom Metal,outgoing_to,12
+Doom Metal,Americana,7
+Doom Metal,Alternative Rock,3
+Doom Metal,incoming_from_oceanus,7
+Doom Metal,Synthpop,2
+Doom Metal,Speed Metal,1
+Doom Metal,Darkwave,1
+Indie Rock,Indie Rock,108
+Indie Rock,Synthwave,22
+Indie Rock,Post-Apocalyptic Folk,2
+Indie Rock,Psychedelic Rock,15
+Indie Rock,Doom Metal,41
+Indie Rock,Indie Folk,9
+Indie Rock,Lo-Fi Electronica,1
+Indie Rock,outgoing_to,7
+Indie Rock,Southern Gothic Rock,1
+Indie Rock,Space Rock,4
+Indie Rock,Dream Pop,18
+Indie Rock,Jazz Surf Rock,5
+Indie Rock,Alternative Rock,9
+Indie Rock,Emo/Pop Punk,1
+Indie Rock,Darkwave,2
+Indie Rock,Americana,4
+Indie Rock,Symphonic Metal,2
+Indie Rock,Blues Rock,1
+Indie Rock,incoming_from_oceanus,3
+Indie Rock,Synthpop,1
+Indie Rock,Avant-Garde Folk,1
+Avant-Garde Folk,Blues Rock,8
+Avant-Garde Folk,Avant-Garde Folk,52
+Avant-Garde Folk,Southern Gothic Rock,37
+Avant-Garde Folk,Alternative Rock,17
+Avant-Garde Folk,Emo/Pop Punk,9
+Avant-Garde Folk,Indie Pop,23
+Avant-Garde Folk,Doom Metal,1
+Avant-Garde Folk,Synthpop,1
+Avant-Garde Folk,Jazz Surf Rock,1
+Avant-Garde Folk,outgoing_to,1
+Emo/Pop Punk,Emo/Pop Punk,109
+Emo/Pop Punk,Alternative Rock,5
+Emo/Pop Punk,Avant-Garde Folk,6
+Emo/Pop Punk,Indie Pop,19
+Emo/Pop Punk,Blues Rock,12
+Emo/Pop Punk,Southern Gothic Rock,28
+Emo/Pop Punk,Dream Pop,3
+Emo/Pop Punk,Lo-Fi Electronica,6
+Emo/Pop Punk,Indie Rock,1
+Emo/Pop Punk,Psychedelic Rock,1
+Emo/Pop Punk,Indie Folk,1
+Emo/Pop Punk,incoming_from_oceanus,1
+Emo/Pop Punk,Doom Metal,1
+Emo/Pop Punk,outgoing_to,1
+Dream Pop,Indie Pop,2
+Dream Pop,Doom Metal,54
+Dream Pop,Psychedelic Rock,85
+Dream Pop,Synthwave,132
+Dream Pop,Indie Rock,41
+Dream Pop,Post-Apocalyptic Folk,24
+Dream Pop,Dream Pop,298
+Dream Pop,Americana,37
+Dream Pop,Space Rock,21
+Dream Pop,Darkwave,25
+Dream Pop,Symphonic Metal,10
+Dream Pop,Jazz Surf Rock,11
+Dream Pop,Southern Gothic Rock,8
+Dream Pop,Alternative Rock,40
+Dream Pop,Synthpop,5
+Dream Pop,Indie Folk,87
+Dream Pop,incoming_from_oceanus,35
+Dream Pop,Desert Rock,12
+Dream Pop,Blues Rock,5
+Dream Pop,outgoing_to,15
+Dream Pop,Avant-Garde Folk,2
+Dream Pop,Lo-Fi Electronica,3
+Desert Rock,Psychedelic Rock,15
+Desert Rock,Doom Metal,29
+Desert Rock,Dream Pop,13
+Desert Rock,Indie Folk,51
+Desert Rock,incoming_from_oceanus,40
+Desert Rock,Desert Rock,11
+Desert Rock,Synthwave,14
+Desert Rock,Synthpop,4
+Desert Rock,Alternative Rock,2
+Desert Rock,Indie Rock,5
+Desert Rock,Post-Apocalyptic Folk,2
+Desert Rock,Darkwave,4
+Desert Rock,Jazz Surf Rock,4
+Desert Rock,outgoing_to,8
+Desert Rock,Symphonic Metal,1
+Desert Rock,Space Rock,3
+Desert Rock,Americana,4
+Desert Rock,Blues Rock,1
+Space Rock,Jazz Surf Rock,6
+Space Rock,Americana,11
+Space Rock,Doom Metal,21
+Space Rock,incoming_from_oceanus,29
+Space Rock,Dream Pop,29
+Space Rock,Indie Folk,21
+Space Rock,Synthwave,26
+Space Rock,Psychedelic Rock,8
+Space Rock,Synthpop,4
+Space Rock,Symphonic Metal,4
+Space Rock,Space Rock,21
+Space Rock,Indie Rock,8
+Space Rock,Post-Apocalyptic Folk,11
+Space Rock,Darkwave,6
+Space Rock,Desert Rock,10
+Space Rock,outgoing_to,4
+Space Rock,Alternative Rock,1
+Southern Gothic Rock,Southern Gothic Rock,174
+Southern Gothic Rock,Avant-Garde Folk,18
+Southern Gothic Rock,Dream Pop,2
+Southern Gothic Rock,Indie Pop,90
+Southern Gothic Rock,Blues Rock,19
+Southern Gothic Rock,Emo/Pop Punk,9
+Southern Gothic Rock,Alternative Rock,11
+Southern Gothic Rock,Speed Metal,4
+Southern Gothic Rock,Jazz Surf Rock,2
+Southern Gothic Rock,Lo-Fi Electronica,2
+Southern Gothic Rock,Indie Folk,1
+Southern Gothic Rock,outgoing_to,3
+Post-Apocalyptic Folk,Doom Metal,14
+Post-Apocalyptic Folk,Synthwave,10
+Post-Apocalyptic Folk,Dream Pop,21
+Post-Apocalyptic Folk,Indie Folk,8
+Post-Apocalyptic Folk,Post-Apocalyptic Folk,28
+Post-Apocalyptic Folk,Americana,6
+Post-Apocalyptic Folk,Space Rock,3
+Post-Apocalyptic Folk,Psychedelic Rock,12
+Post-Apocalyptic Folk,Indie Rock,4
+Post-Apocalyptic Folk,Darkwave,6
+Post-Apocalyptic Folk,Desert Rock,1
+Post-Apocalyptic Folk,Jazz Surf Rock,3
+Post-Apocalyptic Folk,Alternative Rock,2
+Post-Apocalyptic Folk,Symphonic Metal,1
+Post-Apocalyptic Folk,incoming_from_oceanus,2
+Post-Apocalyptic Folk,Avant-Garde Folk,1
+Post-Apocalyptic Folk,Southern Gothic Rock,1
+Post-Apocalyptic Folk,outgoing_to,2
+Synthwave,Doom Metal,128
+Synthwave,Dream Pop,63
+Synthwave,Desert Rock,14
+Synthwave,Synthwave,98
+Synthwave,outgoing_to,15
+Synthwave,Post-Apocalyptic Folk,8
+Synthwave,Psychedelic Rock,18
+Synthwave,incoming_from_oceanus,14
+Synthwave,Indie Folk,55
+Synthwave,Americana,14
+Synthwave,Jazz Surf Rock,13
+Synthwave,Space Rock,14
+Synthwave,Indie Rock,19
+Synthwave,Symphonic Metal,5
+Synthwave,Synthpop,2
+Synthwave,Darkwave,8
+Synthwave,Blues Rock,2
+Synthwave,Alternative Rock,2
+Indie Pop,Emo/Pop Punk,17
+Indie Pop,Indie Pop,37
+Indie Pop,Avant-Garde Folk,19
+Indie Pop,Southern Gothic Rock,44
+Indie Pop,Blues Rock,13
+Indie Pop,Lo-Fi Electronica,2
+Indie Pop,Alternative Rock,4
+Indie Pop,Indie Rock,1
+Indie Pop,Doom Metal,2
+Indie Pop,Space Rock,1
+Indie Pop,outgoing_to,1
+Psychedelic Rock,Doom Metal,11
+Psychedelic Rock,Americana,5
+Psychedelic Rock,Psychedelic Rock,98
+Psychedelic Rock,Synthwave,6
+Psychedelic Rock,Symphonic Metal,1
+Psychedelic Rock,Dream Pop,22
+Psychedelic Rock,Indie Folk,8
+Psychedelic Rock,Desert Rock,5
+Psychedelic Rock,Jazz Surf Rock,1
+Psychedelic Rock,Indie Rock,2
+Psychedelic Rock,outgoing_to,7
+Psychedelic Rock,Lo-Fi Electronica,1
+Psychedelic Rock,Alternative Rock,1
+Psychedelic Rock,Indie Pop,1
+Jazz Surf Rock,Jazz Surf Rock,62
+Jazz Surf Rock,Dream Pop,27
+Jazz Surf Rock,Alternative Rock,8
+Jazz Surf Rock,Indie Folk,17
+Jazz Surf Rock,Synthwave,14
+Jazz Surf Rock,Doom Metal,15
+Jazz Surf Rock,Emo/Pop Punk,2
+Jazz Surf Rock,Symphonic Metal,4
+Jazz Surf Rock,incoming_from_oceanus,7
+Jazz Surf Rock,Desert Rock,5
+Jazz Surf Rock,Americana,4
+Jazz Surf Rock,Indie Rock,3
+Jazz Surf Rock,Space Rock,8
+Jazz Surf Rock,Post-Apocalyptic Folk,6
+Jazz Surf Rock,Psychedelic Rock,4
+Jazz Surf Rock,Southern Gothic Rock,1
+Jazz Surf Rock,Lo-Fi Electronica,1
+Jazz Surf Rock,Indie Pop,1
+Oceanus Folk,incoming_from_oceanus,129
+Synthpop,outgoing_to,9
+Synthpop,Post-Apocalyptic Folk,3
+Synthpop,Indie Folk,5
+Synthpop,incoming_from_oceanus,3
+Synthpop,Synthwave,3
+Synthpop,Speed Metal,2
+Synthpop,Synthpop,6
+Synthpop,Doom Metal,3
+Synthpop,Jazz Surf Rock,1
+Synthpop,Dream Pop,6
+Synthpop,Southern Gothic Rock,1
+Synthpop,Desert Rock,1
+Synthpop,Darkwave,1
+Synthpop,Indie Rock,1
+Symphonic Metal,incoming_from_oceanus,2
+Symphonic Metal,Synthwave,10
+Symphonic Metal,Indie Folk,10
+Symphonic Metal,Psychedelic Rock,5
+Symphonic Metal,Dream Pop,9
+Symphonic Metal,Symphonic Metal,17
+Symphonic Metal,Americana,4
+Symphonic Metal,Indie Rock,1
+Symphonic Metal,Jazz Surf Rock,2
+Symphonic Metal,Doom Metal,8
+Symphonic Metal,Darkwave,1
+Symphonic Metal,Post-Apocalyptic Folk,1
+Symphonic Metal,Space Rock,1
+Symphonic Metal,outgoing_to,3
+Symphonic Metal,Alternative Rock,1
+Unknown,Unknown,50

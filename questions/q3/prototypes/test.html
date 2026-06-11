@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>三位艺术家职业生涯对比分析</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.8/dist/chart.umd.min.js"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3b82f6',
+                        secondary: '#10b981',
+                        accent: '#f59e0b',
+                        dark: '#1e293b',
+                        light: '#f8fafc'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .chart-container {
+                position: relative;
+                height: 400px;
+                width: 100%;
+            }
+            .card-shadow {
+                box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-dark">
+    <div class="container mx-auto px-4 py-8 max-w-7xl">
+        <!-- 页面标题 -->
+        <header class="mb-12 text-center">
+            <h1 class="text-4xl font-bold mb-4 text-dark">三位艺术家职业生涯对比分析</h1>
+            <p class="text-lg text-gray-600 max-w-3xl mx-auto">
+                基于Sailor Shift、Jay Walters和Kimberly Snyder的职业生涯数据，从多个维度分析音乐行业新星的崛起模式与成功特征
+            </p>
+        </header>
+
+        <!-- 核心指标总览 -->
+        <section class="mb-12">
+            <h2 class="text-2xl font-bold mb-6 border-b pb-2">核心指标总览</h2>
+            <div class="overflow-x-auto">
+                <table class="w-full bg-white rounded-lg card-shadow">
+                    <thead>
+                        <tr class="bg-gray-100">
+                            <th class="px-6 py-3 text-left text-sm font-semibold text-gray-700 uppercase tracking-wider">维度</th>
+                            <th class="px-6 py-3 text-left text-sm font-semibold text-primary uppercase tracking-wider">Sailor Shift</th>
+                            <th class="px-6 py-3 text-left text-sm font-semibold text-secondary uppercase tracking-wider">Jay Walters</th>
+                            <th class="px-6 py-3 text-left text-sm font-semibold text-accent uppercase tracking-wider">Kimberly Snyder</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-gray-200">
+                        <tr>
+                            <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">出道年份</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-sm">2024</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-sm">1984</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-sm">2016</td>
+                        </tr>
+                        <tr class="bg-gray-50">
+                            <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">活跃时长</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-sm">16年</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-sm">46年</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-sm">13年</td>
+                        </tr>
+                        <tr>
+                            <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">总作品数</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-sm">40（21专辑+19歌曲）</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-sm">39（7专辑+32歌曲）</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-sm">30（4专辑+26歌曲）</td>
+                        </tr>
+                        <tr class="bg-gray-50">
+                            <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">代表作占比</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-sm">62.5%（25/40）</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-sm">97.4%（38/39）</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-sm">96.7%（29/30）</td>
+                        </tr>
+                        <tr>
+                            <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">核心流派</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-sm">Oceanus Folk（95%）</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-sm">Southern Gothic Rock（64%）</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-sm">Dream Pop（53%）</td>
+                        </tr>
+                        <tr class="bg-gray-50">
+                            <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">角色多样性</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-sm">2种（作词/表演）</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-sm">4种（作词/作曲/表演/制作）</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-sm">4种（作词/作曲/表演/制作）</td>
+                        </tr>
+                        <tr>
+                            <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">单作品最高影响力</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-sm">2（下游影响数）</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-sm">11（下游影响数）</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-sm">11（下游影响数）</td>
+                        </tr>
+                        <tr class="bg-gray-50">
+                            <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">累计总影响力</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-sm">26</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-sm">193</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-sm">168</td>
+                        </tr>
+                        <tr>
+                            <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">崛起模式</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-sm">现象级垂直破圈</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-sm">传统慢热常青</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-sm">快速爆发型</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 图表网格 -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-12">
+            <!-- 核心指标雷达图 -->
+            <section class="bg-white rounded-lg p-6 card-shadow">
+                <h3 class="text-xl font-semibold mb-4">核心能力雷达图</h3>
+                <div class="chart-container">
+                    <canvas id="radarChart"></canvas>
+                </div>
+                <p class="mt-4 text-sm text-gray-600">
+                    对比三位艺术家在作品数量、代表作质量、影响力、流派专注度和角色多样性五个维度的综合表现
+                </p>
+            </section>
+
+            <!-- 作品产出时间线 -->
+            <section class="bg-white rounded-lg p-6 card-shadow">
+                <h3 class="text-xl font-semibold mb-4">年度作品产出数量</h3>
+                <div class="chart-container">
+                    <canvas id="outputChart"></canvas>
+                </div>
+                <p class="mt-4 text-sm text-gray-600">
+                    展示三位艺术家职业生涯中每年的作品产出数量，反映其创作节奏和活跃度
+                </p>
+            </section>
+
+            <!-- 影响力增长曲线 -->
+            <section class="bg-white rounded-lg p-6 card-shadow">
+                <h3 class="text-xl font-semibold mb-4">累计影响力增长曲线</h3>
+                <div class="chart-container">
+                    <canvas id="influenceChart"></canvas>
+                </div>
+                <p class="mt-4 text-sm text-gray-600">
+                    展示三位艺术家职业生涯中累计下游影响力的变化趋势，清晰呈现各自的崛起节点
+                </p>
+            </section>
+
+            <!-- 流派分布饼图 -->
+            <section class="bg-white rounded-lg p-6 card-shadow">
+                <h3 class="text-xl font-semibold mb-4">作品流派分布</h3>
+                <div class="chart-container">
+                    <canvas id="genreChart"></canvas>
+                </div>
+                <p class="mt-4 text-sm text-gray-600">
+                    展示三位艺术家作品的流派分布情况，反映其艺术风格的专注度和多样性
+                </p>
+            </section>
+
+            <!-- 角色分布柱状图 -->
+            <section class="bg-white rounded-lg p-6 card-shadow lg:col-span-2">
+                <h3 class="text-xl font-semibold mb-4">职业角色分布</h3>
+                <div class="chart-container">
+                    <canvas id="roleChart"></canvas>
+                </div>
+                <p class="mt-4 text-sm text-gray-600">
+                    展示三位艺术家在音乐创作中扮演的不同角色数量，反映其综合能力和行业话语权
+                </p>
+            </section>
+        </section>
+
+        <!-- 分析结论 -->
+        <section class="bg-white rounded-lg p-6 card-shadow mb-8">
+            <h2 class="text-2xl font-bold mb-4">关键发现与结论</h2>
+            <div class="space-y-4 text-gray-700">
+                <p>
+                    <strong>1. 三种截然不同的崛起模式：</strong> Sailor Shift代表了"现象级垂直破圈"模式，通过一首爆款单曲实现从0到1的跨越；Jay Walters是"传统慢热常青"模式，经过20年积累才达到影响力巅峰；Kimberly Snyder则是"快速爆发型"，仅用7年就接近了Jay 46年的影响力水平。
+                </p>
+                <p>
+                    <strong>2. 爆款作品是破圈关键：</strong> 三位艺术家都有明确的影响力爆发节点，且都与1-2首现象级作品相关。Sailor在2028年凭借《Electric Eel Love》实现突破，Jay在2004年凭借《Whispers and Touches》迎来第一次爆发，Kimberly则在2023年凭借《Fragments of Joy》和《Partner or Pretender》同时爆发。
+                </p>
+                <p>
+                    <strong>3. 垂直深耕与适度跨界的平衡：</strong> 成功的艺术家都有明确的核心流派身份，但同时也会适度融合其他流派元素。Sailor虽然高度专注于Oceanus Folk，但也尝试了Synthwave和Americana；Jay和Kimberly则在核心流派基础上融合了更多元的风格。
+                </p>
+                <p>
+                    <strong>4. 多角色能力提升长期价值：</strong> 具备全流程创作能力（作词、作曲、表演、制作）的艺术家拥有更高的行业话语权和更持久的影响力。Jay和Kimberly的多角色能力使他们能够通过制作其他艺人的作品进一步扩大自己的影响力网络。
+                </p>
+            </div>
+        </section>
+
+        <!-- 页脚 -->
+        <footer class="text-center text-gray-500 text-sm">
+            <p>数据来源：音乐艺术家知识图谱 | 生成时间：2040年</p>
+        </footer>
+    </div>
+
+    <script>
+        // 数据准备
+        const artists = {
+            sailor: {
+                name: "Sailor Shift",
+                color: "#3b82f6",
+                works: [
+                    {year: 2024, count: 1, influence: 2},
+                    {year: 2025, count: 1, influence: 0},
+                    {year: 2026, count: 1, influence: 0},
+                    {year: 2028, count: 5, influence: 5},
+                    {year: 2029, count: 1, influence: 2},
+                    {year: 2030, count: 5, influence: 5},
+                    {year: 2031, count: 4, influence: 1},
+                    {year: 2032, count: 2, influence: 1},
+                    {year: 2033, count: 2, influence: 1},
+                    {year: 2034, count: 5, influence: 5},
+                    {year: 2035, count: 1, influence: 0},
+                    {year: 2036, count: 3, influence: 2},
+                    {year: 2037, count: 1, influence: 0},
+                    {year: 2038, count: 3, influence: 4},
+                    {year: 2040, count: 3, influence: 0}
+                ],
+                genres: {
+                    "Oceanus Folk": 38,
+                    "Synthwave": 1,
+                    "Americana": 1
+                },
+                roles: {
+                    "LyricistOf": 21,
+                    "PerformerOf": 19
+                },
+                radar: [40, 25, 26, 95, 2]
+            },
+            jay: {
+                name: "Jay Walters",
+                color: "#10b981",
+                works: [
+                    {year: 1984, count: 1, influence: 2},
+                    {year: 1989, count: 1, influence: 1},
+                    {year: 1991, count: 1, influence: 2},
+                    {year: 1992, count: 1, influence: 1},
+                    {year: 1993, count: 1, influence: 2},
+                    {year: 1994, count: 2, influence: 3},
+                    {year: 1995, count: 1, influence: 1},
+                    {year: 1996, count: 1, influence: 3},
+                    {year: 1997, count: 2, influence: 5},
+                    {year: 1998, count: 2, influence: 10},
+                    {year: 1999, count: 1, influence: 2},
+                    {year: 2000, count: 2, influence: 10},
+                    {year: 2003, count: 1, influence: 3},
+                    {year: 2004, count: 2, influence: 15},
+                    {year: 2005, count: 1, influence: 6},
+                    {year: 2006, count: 2, influence: 11},
+                    {year: 2008, count: 1, influence: 5},
+                    {year: 2009, count: 2, influence: 16},
+                    {year: 2012, count: 1, influence: 7},
+                    {year: 2013, count: 1, influence: 7},
+                    {year: 2014, count: 2, influence: 16},
+                    {year: 2017, count: 1, influence: 10},
+                    {year: 2019, count: 1, influence: 5},
+                    {year: 2021, count: 1, influence: 11},
+                    {year: 2023, count: 2, influence: 15},
+                    {year: 2026, count: 2, influence: 17},
+                    {year: 2030, count: 1, influence: 7}
+                ],
+                genres: {
+                    "Southern Gothic Rock": 25,
+                    "Indie Pop": 9,
+                    "Alternative Rock": 2,
+                    "Emo/Pop Punk": 2,
+                    "Other": 1
+                },
+                roles: {
+                    "PerformerOf": 15,
+                    "ProducerOf": 14,
+                    "ComposerOf": 6,
+                    "LyricistOf": 4
+                },
+                radar: [39, 38, 193, 64, 4]
+            },
+            kimberly: {
+                name: "Kimberly Snyder",
+                color: "#f59e0b",
+                works: [
+                    {year: 2016, count: 2, influence: 4},
+                    {year: 2017, count: 1, influence: 4},
+                    {year: 2018, count: 2, influence: 7},
+                    {year: 2019, count: 2, influence: 5},
+                    {year: 2020, count: 1, influence: 7},
+                    {year: 2023, count: 10, influence: 56},
+                    {year: 2024, count: 2, influence: 12},
+                    {year: 2025, count: 2, influence: 16},
+                    {year: 2026, count: 3, influence: 23},
+                    {year: 2027, count: 2, influence: 15},
+                    {year: 2028, count: 2, influence: 10},
+                    {year: 2029, count: 2, influence: 12}
+                ],
+                genres: {
+                    "Dream Pop": 16,
+                    "Synthwave": 7,
+                    "Indie Rock": 3,
+                    "Space Rock": 2,
+                    "Symphonic Metal": 1,
+                    "Post-Apocalyptic Folk": 1
+                },
+                roles: {
+                    "PerformerOf": 15,
+                    "ProducerOf": 8,
+                    "ComposerOf": 4,
+                    "LyricistOf": 3
+                },
+                radar: [30, 29, 168, 53, 4]
+            }
+        };
+
+        // 雷达图
+        const radarCtx = document.getElementById('radarChart').getContext('2d');
+        new Chart(radarCtx, {
+            type: 'radar',
+            data: {
+                labels: ['作品数量', '代表作数量', '累计影响力', '流派专注度(%)', '角色多样性'],
+                datasets: [
+                    {
+                        label: artists.sailor.name,
+                        data: artists.sailor.radar,
+                        backgroundColor: 'rgba(59, 130, 246, 0.2)',
+                        borderColor: artists.sailor.color,
+                        pointBackgroundColor: artists.sailor.color,
+                        pointBorderColor: '#fff',
+                        pointHoverBackgroundColor: '#fff',
+                        pointHoverBorderColor: artists.sailor.color
+                    },
+                    {
+                        label: artists.jay.name,
+                        data: artists.jay.radar,
+                        backgroundColor: 'rgba(16, 185, 129, 0.2)',
+                        borderColor: artists.jay.color,
+                        pointBackgroundColor: artists.jay.color,
+                        pointBorderColor: '#fff',
+                        pointHoverBackgroundColor: '#fff',
+                        pointHoverBorderColor: artists.jay.color
+                    },
+                    {
+                        label: artists.kimberly.name,
+                        data: artists.kimberly.radar,
+                        backgroundColor: 'rgba(245, 158, 11, 0.2)',
+                        borderColor: artists.kimberly.color,
+                        pointBackgroundColor: artists.kimberly.color,
+                        pointBorderColor: '#fff',
+                        pointHoverBackgroundColor: '#fff',
+                        pointHoverBorderColor: artists.kimberly.color
+                    }
+                ]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    r: {
+                        angleLines: {
+                            display: true
+                        },
+                        suggestedMin: 0,
+                        suggestedMax: 200
+                    }
+                }
+            }
+        });
+
+        // 作品产出时间线
+        const outputCtx = document.getElementById('outputChart').getContext('2d');
+        
+        // 生成年份范围
+        const years = [];
+        for (let year = 1980; year <= 2040; year++) {
+            years.push(year);
+        }
+        
+        // 生成各艺术家每年的作品数量
+        const sailorOutput = years.map(year => {
+            const work = artists.sailor.works.find(w => w.year === year);
+            return work ? work.count : 0;
+        });
+        
+        const jayOutput = years.map(year => {
+            const work = artists.jay.works.find(w => w.year === year);
+            return work ? work.count : 0;
+        });
+        
+        const kimberlyOutput = years.map(year => {
+            const work = artists.kimberly.works.find(w => w.year === year);
+            return work ? work.count : 0;
+        });
+        
+        new Chart(outputCtx, {
+            type: 'line',
+            data: {
+                labels: years,
+                datasets: [
+                    {
+                        label: artists.sailor.name,
+                        data: sailorOutput,
+                        borderColor: artists.sailor.color,
+                        backgroundColor: 'rgba(59, 130, 246, 0.1)',
+                        fill: true,
+                        tension: 0.4
+                    },
+                    {
+                        label: artists.jay.name,
+                        data: jayOutput,
+                        borderColor: artists.jay.color,
+                        backgroundColor: 'rgba(16, 185, 129, 0.1)',
+                        fill: true,
+                        tension: 0.4
+                    },
+                    {
+                        label: artists.kimberly.name,
+                        data: kimberlyOutput,
+                        borderColor: artists.kimberly.color,
+                        backgroundColor: 'rgba(245, 158, 11, 0.1)',
+                        fill: true,
+                        tension: 0.4
+                    }
+                ]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                interaction: {
+                    mode: 'index',
+                    intersect: false,
+                },
+                scales: {
+                    x: {
+                        display: true,
+                        title: {
+                            display: true,
+                            text: '年份'
+                        }
+                    },
+                    y: {
+                        display: true,
+                        title: {
+                            display: true,
+                            text: '作品数量'
+                        },
+                        min: 0
+                    }
+                }
+            }
+        });
+
+        // 影响力增长曲线
+        const influenceCtx = document.getElementById('influenceChart').getContext('2d');
+        
+        // 计算累计影响力
+        function calculateCumulativeInfluence(works) {
+            const cumulative = {};
+            let total = 0;
+            
+            // 初始化所有年份为0
+            for (let year = 1980; year <= 2040; year++) {
+                cumulative[year] = 0;
+            }
+            
+            // 计算每年的影响力并累加
+            works.forEach(work => {
+                total += work.influence;
+                cumulative[work.year] = total;
+            });
+            
+            // 填充中间年份的值
+            let lastValue = 0;
+            for (let year = 1980; year <= 2040; year++) {
+                if (cumulative[year] === 0 && lastValue > 0) {
+                    cumulative[year] = lastValue;
+                } else if (cumulative[year] > 0) {
+                    lastValue = cumulative[year];
+                }
+            }
+            
+            return years.map(year => cumulative[year]);
+        }
+        
+        const sailorInfluence = calculateCumulativeInfluence(artists.sailor.works);
+        const jayInfluence = calculateCumulativeInfluence(artists.jay.works);
+        const kimberlyInfluence = calculateCumulativeInfluence(artists.kimberly.works);
+        
+        new Chart(influenceCtx, {
+            type: 'line',
+            data: {
+                labels: years,
+                datasets: [
+                    {
+                        label: artists.sailor.name,
+                        data: sailorInfluence,
+                        borderColor: artists.sailor.color,
+                        backgroundColor: 'rgba(59, 130, 246, 0.1)',
+                        fill: true,
+                        tension: 0.1
+                    },
+                    {
+                        label: artists.jay.name,
+                        data: jayInfluence,
+                        borderColor: artists.jay.color,
+                        backgroundColor: 'rgba(16, 185, 129, 0.1)',
+                        fill: true,
+                        tension: 0.1
+                    },
+                    {
+                        label: artists.kimberly.name,
+                        data: kimberlyInfluence,
+                        borderColor: artists.kimberly.color,
+                        backgroundColor: 'rgba(245, 158, 11, 0.1)',
+                        fill: true,
+                        tension: 0.1
+                    }
+                ]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                interaction: {
+                    mode: 'index',
+                    intersect: false,
+                },
+                scales: {
+                    x: {
+                        display: true,
+                        title: {
+                            display: true,
+                            text: '年份'
+                        }
+                    },
+                    y: {
+                        display: true,
+                        title: {
+                            display: true,
+                            text: '累计下游影响力'
+                        },
+                        min: 0
+                    }
+                }
+            }
+        });
+
+        // 流派分布饼图
+        const genreCtx = document.getElementById('genreChart').getContext('2d');
+        
+        // 为了清晰显示，只展示前4个流派，其他合并为"其他"
+        function prepareGenreData(genres) {
+            const sortedGenres = Object.entries(genres).sort((a, b) => b[1] - a[1]);
+            const topGenres = sortedGenres.slice(0, 4);
+            const otherCount = sortedGenres.slice(4).reduce((sum, [_, count]) => sum + count, 0);
+            
+            const labels = topGenres.map(([name]) => name);
+            const data = topGenres.map(([_, count]) => count);
+            
+            if (otherCount > 0) {
+                labels.push('其他');
+                data.push(otherCount);
+            }
+            
+            return { labels, data };
+        }
+        
+        const sailorGenres = prepareGenreData(artists.sailor.genres);
+        const jayGenres = prepareGenreData(artists.jay.genres);
+        const kimberlyGenres = prepareGenreData(artists.kimberly.genres);
+        
+        // 创建三个饼图，每个艺术家一个
+        new Chart(genreCtx, {
+            type: 'doughnut',
+            data: {
+                labels: ['Oceanus Folk', 'Synthwave', 'Americana', '其他'],
+                datasets: [
+                    {
+                        label: artists.sailor.name,
+                        data: [38, 1, 1, 0],
+                        backgroundColor: [
+                            '#3b82f6',
+                            '#60a5fa',
+                            '#93c5fd',
+                            '#dbeafe'
+                        ],
+                        borderWidth: 1
+                    }
+                ]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        position: 'right',
+                    },
+                    tooltip: {
+                        callbacks: {
+                            label: function(context) {
+                                const label = context.label || '';
+                                const value = context.raw;
+                                const total = context.dataset.data.reduce((a, b) => a + b, 0);
+                                const percentage = Math.round((value / total) * 100);
+                                return `${label}: ${value} (${percentage}%)`;
+                            }
+                        }
+                    }
+                }
+            }
+        });
+
+        // 角色分布柱状图
+        const roleCtx = document.getElementById('roleChart').getContext('2d');
+        
+        // 获取所有角色
+        const allRoles = [...new Set([
+            ...Object.keys(artists.sailor.roles),
+            ...Object.keys(artists.jay.roles),
+            ...Object.keys(artists.kimberly.roles)
+        ])];
+        
+        // 生成各艺术家的角色数据
+        const sailorRoles = allRoles.map(role => artists.sailor.roles[role] || 0);
+        const jayRoles = allRoles.map(role => artists.jay.roles[role] || 0);
+        const kimberlyRoles = allRoles.map(role => artists.kimberly.roles[role] || 0);
+        
+        new Chart(roleCtx, {
+            type: 'bar',
+            data: {
+                labels: allRoles.map(role => role.replace('Of', '')),
+                datasets: [
+                    {
+                        label: artists.sailor.name,
+                        data: sailorRoles,
+                        backgroundColor: artists.sailor.color
+                    },
+                    {
+                        label: artists.jay.name,
+                        data: jayRoles,
+                        backgroundColor: artists.jay.color
+                    },
+                    {
+                        label: artists.kimberly.name,
+                        data: kimberlyRoles,
+                        backgroundColor: artists.kimberly.color
+                    }
+                ]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    x: {
+                        display: true,
+                        title: {
+                            display: true,
+                            text: '职业角色'
+                        }
+                    },
+                    y: {
+                        display: true,
+                        title: {
+                            display: true,
+                            text: '作品数量'
+                        },
+                        min: 0
+                    }
+                }
+            }
+        });
+    </script>
+</body>
+</html>

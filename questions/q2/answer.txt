@@ -1,0 +1,30 @@
+Question 2a: Was the influence of Oceanus Folk intermittent or did it have a gradual rise?
+The influence was intermittent with significant surges , not a steady gradual rise. Based on the influence by year data:
+- Early period (2004-2016) : Very low activity (1-7 songs influenced per year)
+- First spike (2017) : 18 songs showed a marked increase
+- Major breakthrough (2023) : 45 songs marked a dramatic surge
+- Sustained peak (2026-2029) : 40-45 songs per year showed the influence remained strong
+- Decline (2030+) : Activity decreased significantly after 2030
+
+Question 2b: What genres and top artists have been most influenced by Oceanus Folk?
+Top Genres Influenced:
+1. Desert Rock (40 connections)
+2. Dream Pop (35)
+3. Indie Folk (31)
+4. Space Rock (29)
+5. Americana (10)
+Top Artists Influenced:
+- Min He (8), Xiuying Li (7), Xia Cui (7), Qiang Cui (7), Gang Lin (7), Yan Zou (6), Guiying Liao (6), Lei Jin (6), Zacharie Martins (6), Qiang Yuan (6)
+
+Question 2c: How has Oceanus Folk changed with Sailor Shift's rise? From which genres does it draw contemporary inspiration?
+Oceanus Folk has evolved significantly, incorporating influences from:
+1. Indie Folk (82 connections - the dominant source)
+2. Lo-Fi Electronica (341 self-reinforcement + 5 external)
+3. Dream Pop (15)
+4. Alternative Rock (5)
+5. Darkwave (4)
+Era Evolution:
+- Pre-2028: Minimal Oceanus Folk production
+- 2023: Major breakthrough with 45 songs
+- 2026-2029: Sustained peak (40+ songs per year)
+- The genre shifted from pure traditional folk toward hybridization with Indie Folk and electronic elements as Sailor Shift's global popularity grew

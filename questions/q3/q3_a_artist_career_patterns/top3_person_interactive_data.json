@@ -1,0 +1,1465 @@
+{
+  "topPersons": [
+    {
+      "id": 17255,
+      "name": "Sailor Shift",
+      "group": [
+        "Ivy Echos"
+      ],
+      "careerWorks": [
+        {
+          "id": 17327,
+          "name": "Drowned Harbor",
+          "type": "MusicalGroup",
+          "year": null,
+          "genre": null,
+          "notable": false,
+          "roles": [
+            "LyricalReferenceTo"
+          ],
+          "upstreamCount": 17,
+          "downstreamCount": 12
+        },
+        {
+          "id": 17260,
+          "name": "Ivy Echos",
+          "type": "MusicalGroup",
+          "year": null,
+          "genre": null,
+          "notable": false,
+          "roles": [
+            "DirectlySamples"
+          ],
+          "upstreamCount": 17,
+          "downstreamCount": 15
+        },
+        {
+          "id": 17192,
+          "name": "The Fiddle & The Fjord",
+          "type": "MusicalGroup",
+          "year": null,
+          "genre": null,
+          "notable": false,
+          "roles": [
+            "InStyleOf"
+          ],
+          "upstreamCount": 7,
+          "downstreamCount": 12
+        },
+        {
+          "id": 17299,
+          "name": "The Saltwater Weavers",
+          "type": "MusicalGroup",
+          "year": null,
+          "genre": null,
+          "notable": false,
+          "roles": [
+            "InStyleOf"
+          ],
+          "upstreamCount": 20,
+          "downstreamCount": 9
+        },
+        {
+          "id": 17261,
+          "name": "The Kelp Forest Canticles",
+          "type": "Album",
+          "year": 2024,
+          "genre": "Oceanus Folk",
+          "notable": true,
+          "roles": [
+            "LyricistOf"
+          ],
+          "upstreamCount": 9,
+          "downstreamCount": 2
+        },
+        {
+          "id": 17262,
+          "name": "Luminescent Tides",
+          "type": "Album",
+          "year": 2025,
+          "genre": "Oceanus Folk",
+          "notable": true,
+          "roles": [
+            "LyricistOf"
+          ],
+          "upstreamCount": 6,
+          "downstreamCount": 0
+        },
+        {
+          "id": 17263,
+          "name": "Shoreline Sonnets",
+          "type": "Album",
+          "year": 2026,
+          "genre": "Oceanus Folk",
+          "notable": true,
+          "roles": [
+            "LyricistOf"
+          ],
+          "upstreamCount": 7,
+          "downstreamCount": 0
+        },
+        {
+          "id": 17282,
+          "name": "Chord of the Deep",
+          "type": "Song",
+          "year": 2028,
+          "genre": "Oceanus Folk",
+          "notable": false,
+          "roles": [
+            "PerformerOf"
+          ],
+          "upstreamCount": 0,
+          "downstreamCount": 0
+        },
+        {
+          "id": 17280,
+          "name": "Electric Eel Love",
+          "type": "Song",
+          "year": 2028,
+          "genre": "Oceanus Folk",
+          "notable": true,
+          "roles": [
+            "PerformerOf"
+          ],
+          "upstreamCount": 0,
+          "downstreamCount": 2
+        },
+        {
+          "id": 17279,
+          "name": "High Tide Heartbeat",
+          "type": "Song",
+          "year": 2028,
+          "genre": "Oceanus Folk",
+          "notable": false,
+          "roles": [
+            "PerformerOf"
+          ],
+          "upstreamCount": 0,
+          "downstreamCount": 1
+        },
+        {
+          "id": 17281,
+          "name": "Sun-Drenched Daydream",
+          "type": "Song",
+          "year": 2028,
+          "genre": "Oceanus Folk",
+          "notable": false,
+          "roles": [
+            "PerformerOf"
+          ],
+          "upstreamCount": 0,
+          "downstreamCount": 0
+        },
+        {
+          "id": 17272,
+          "name": "Tidal Pop Waves",
+          "type": "Album",
+          "year": 2028,
+          "genre": "Oceanus Folk",
+          "notable": true,
+          "roles": [
+            "LyricistOf",
+            "PerformerOf"
+          ],
+          "upstreamCount": 3,
+          "downstreamCount": 0
+        },
+        {
+          "id": 17231,
+          "name": "Tides of Echos",
+          "type": "Album",
+          "year": 2029,
+          "genre": "Oceanus Folk",
+          "notable": true,
+          "roles": [
+            "LyricistOf"
+          ],
+          "upstreamCount": 6,
+          "downstreamCount": 2
+        },
+        {
+          "id": 17285,
+          "name": "Driftwood Lullaby",
+          "type": "Song",
+          "year": 2030,
+          "genre": "Oceanus Folk",
+          "notable": false,
+          "roles": [
+            "PerformerOf"
+          ],
+          "upstreamCount": 0,
+          "downstreamCount": 1
+        },
+        {
+          "id": 17283,
+          "name": "Heart of the Habitat",
+          "type": "Song",
+          "year": 2030,
+          "genre": "Oceanus Folk",
+          "notable": false,
+          "roles": [
+            "PerformerOf"
+          ],
+          "upstreamCount": 0,
+          "downstreamCount": 0
+        },
+        {
+          "id": 17284,
+          "name": "Reef Rhythm",
+          "type": "Song",
+          "year": 2030,
+          "genre": "Oceanus Folk",
+          "notable": false,
+          "roles": [
+            "PerformerOf"
+          ],
+          "upstreamCount": 0,
+          "downstreamCount": 0
+        },
+        {
+          "id": 17273,
+          "name": "Salty Dreams",
+          "type": "Album",
+          "year": 2030,
+          "genre": "Oceanus Folk",
+          "notable": true,
+          "roles": [
+            "LyricistOf",
+            "PerformerOf"
+          ],
+          "upstreamCount": 1,
+          "downstreamCount": 2
+        },
+        {
+          "id": 17410,
+          "name": "Seashell Serenade",
+          "type": "Song",
+          "year": 2030,
+          "genre": "Oceanus Folk",
+          "notable": true,
+          "roles": [
+            "PerformerOf"
+          ],
+          "upstreamCount": 1,
+          "downstreamCount": 0
+        },
+        {
+          "id": 17252,
+          "name": "Hidden Depths",
+          "type": "Album",
+          "year": 2031,
+          "genre": "Oceanus Folk",
+          "notable": true,
+          "roles": [
+            "LyricistOf"
+          ],
+          "upstreamCount": 4,
+          "downstreamCount": 0
+        },
+        {
+          "id": 16961,
+          "name": "Neon Heartbeat",
+          "type": "Album",
+          "year": 2031,
+          "genre": "Synthwave",
+          "notable": false,
+          "roles": [
+            "LyricistOf"
+          ],
+          "upstreamCount": 4,
+          "downstreamCount": 0
+        },
+        {
+          "id": 17356,
+          "name": "Submerged Sonatas",
+          "type": "Album",
+          "year": 2031,
+          "genre": "Oceanus Folk",
+          "notable": true,
+          "roles": [
+            "LyricistOf",
+            "PerformerOf"
+          ],
+          "upstreamCount": 4,
+          "downstreamCount": 0
+        },
+        {
+          "id": 17350,
+          "name": "Tidesworn Ballads",
+          "type": "Album",
+          "year": 2031,
+          "genre": "Oceanus Folk",
+          "notable": true,
+          "roles": [
+            "LyricistOf",
+            "PerformerOf"
+          ],
+          "upstreamCount": 4,
+          "downstreamCount": 1
+        },
+        {
+          "id": 17286,
+          "name": "Saltwater Hymn",
+          "type": "Song",
+          "year": 2032,
+          "genre": "Oceanus Folk",
+          "notable": false,
+          "roles": [
+            "PerformerOf"
+          ],
+          "upstreamCount": 0,
+          "downstreamCount": 1
+        },
+        {
+          "id": 17274,
+          "name": "The Current & The Chord",
+          "type": "Album",
+          "year": 2032,
+          "genre": "Oceanus Folk",
+          "notable": true,
+          "roles": [
+            "LyricistOf",
+            "PerformerOf"
+          ],
+          "upstreamCount": 1,
+          "downstreamCount": 0
+        },
+        {
+          "id": 16989,
+          "name": "Ballads for the End of Time",
+          "type": "Album",
+          "year": 2033,
+          "genre": "Oceanus Folk",
+          "notable": true,
+          "roles": [
+            "LyricistOf"
+          ],
+          "upstreamCount": 6,
+          "downstreamCount": 0
+        },
+        {
+          "id": 16999,
+          "name": "Melancholy Circuitry",
+          "type": "Album",
+          "year": 2033,
+          "genre": "Americana",
+          "notable": true,
+          "roles": [
+            "LyricistOf"
+          ],
+          "upstreamCount": 5,
+          "downstreamCount": 1
+        },
+        {
+          "id": 17289,
+          "name": "Barnacle Heart",
+          "type": "Song",
+          "year": 2034,
+          "genre": "Oceanus Folk",
+          "notable": false,
+          "roles": [
+            "PerformerOf"
+          ],
+          "upstreamCount": 0,
+          "downstreamCount": 1
+        },
+        {
+          "id": 17275,
+          "name": "Coral Beats",
+          "type": "Album",
+          "year": 2034,
+          "genre": "Oceanus Folk",
+          "notable": true,
+          "roles": [
+            "LyricistOf",
+            "PerformerOf"
+          ],
+          "upstreamCount": 4,
+          "downstreamCount": 2
+        },
+        {
+          "id": 17047,
+          "name": "Drifting Between the Stars and the Sea",
+          "type": "Album",
+          "year": 2034,
+          "genre": "Oceanus Folk",
+          "notable": true,
+          "roles": [
+            "LyricistOf"
+          ],
+          "upstreamCount": 7,
+          "downstreamCount": 0
+        },
+        {
+          "id": 17288,
+          "name": "Into the Current",
+          "type": "Song",
+          "year": 2034,
+          "genre": "Oceanus Folk",
+          "notable": false,
+          "roles": [
+            "PerformerOf"
+          ],
+          "upstreamCount": 0,
+          "downstreamCount": 0
+        },
+        {
+          "id": 17287,
+          "name": "Moon Over the Tide",
+          "type": "Song",
+          "year": 2034,
+          "genre": "Oceanus Folk",
+          "notable": true,
+          "roles": [
+            "PerformerOf"
+          ],
+          "upstreamCount": 0,
+          "downstreamCount": 2
+        },
+        {
+          "id": 17048,
+          "name": "Artificial Sunsets",
+          "type": "Album",
+          "year": 2035,
+          "genre": "Oceanus Folk",
+          "notable": true,
+          "roles": [
+            "LyricistOf"
+          ],
+          "upstreamCount": 7,
+          "downstreamCount": 0
+        },
+        {
+          "id": 17290,
+          "name": "Fog & Fiddle",
+          "type": "Song",
+          "year": 2036,
+          "genre": "Oceanus Folk",
+          "notable": true,
+          "roles": [
+            "PerformerOf"
+          ],
+          "upstreamCount": 0,
+          "downstreamCount": 2
+        },
+        {
+          "id": 17291,
+          "name": "The Fisherman's Prayer",
+          "type": "Song",
+          "year": 2036,
+          "genre": "Oceanus Folk",
+          "notable": false,
+          "roles": [
+            "PerformerOf"
+          ],
+          "upstreamCount": 0,
+          "downstreamCount": 0
+        },
+        {
+          "id": 17276,
+          "name": "Tides & Ballads",
+          "type": "Album",
+          "year": 2036,
+          "genre": "Oceanus Folk",
+          "notable": true,
+          "roles": [
+            "LyricistOf",
+            "PerformerOf"
+          ],
+          "upstreamCount": 3,
+          "downstreamCount": 0
+        },
+        {
+          "id": 17121,
+          "name": "Ballads for the Low Tide",
+          "type": "Album",
+          "year": 2037,
+          "genre": "Oceanus Folk",
+          "notable": true,
+          "roles": [
+            "LyricistOf"
+          ],
+          "upstreamCount": 5,
+          "downstreamCount": 0
+        },
+        {
+          "id": 17049,
+          "name": "Electric Reverie",
+          "type": "Album",
+          "year": 2038,
+          "genre": "Oceanus Folk",
+          "notable": true,
+          "roles": [
+            "LyricistOf"
+          ],
+          "upstreamCount": 7,
+          "downstreamCount": 2
+        },
+        {
+          "id": 17277,
+          "name": "Oceanbound",
+          "type": "Album",
+          "year": 2038,
+          "genre": "Oceanus Folk",
+          "notable": true,
+          "roles": [
+            "LyricistOf",
+            "PerformerOf"
+          ],
+          "upstreamCount": 3,
+          "downstreamCount": 2
+        },
+        {
+          "id": 17292,
+          "name": "Stormsong",
+          "type": "Song",
+          "year": 2038,
+          "genre": "Oceanus Folk",
+          "notable": true,
+          "roles": [
+            "PerformerOf"
+          ],
+          "upstreamCount": 0,
+          "downstreamCount": 2
+        },
+        {
+          "id": 17278,
+          "name": "Echoes of the Deep",
+          "type": "Album",
+          "year": 2040,
+          "genre": "Oceanus Folk",
+          "notable": true,
+          "roles": [
+            "LyricistOf",
+            "PerformerOf"
+          ],
+          "upstreamCount": 3,
+          "downstreamCount": 0
+        },
+        {
+          "id": 17293,
+          "name": "Salt in My Veins",
+          "type": "Song",
+          "year": 2040,
+          "genre": "Oceanus Folk",
+          "notable": false,
+          "roles": [
+            "PerformerOf"
+          ],
+          "upstreamCount": 0,
+          "downstreamCount": 0
+        },
+        {
+          "id": 17294,
+          "name": "The Last Mariner",
+          "type": "Song",
+          "year": 2040,
+          "genre": "Oceanus Folk",
+          "notable": false,
+          "roles": [
+            "PerformerOf"
+          ],
+          "upstreamCount": 0,
+          "downstreamCount": 0
+        }
+      ]
+    },
+    {
+      "id": 2070,
+      "name": "Jay Walters",
+      "group": [
+        "Quattro Voci"
+      ],
+      "careerWorks": [
+        {
+          "id": 2595,
+          "name": "Ripples of Feathered Whispers",
+          "type": "Song",
+          "year": 1984,
+          "genre": "Indie Pop",
+          "notable": true,
+          "roles": [
+            "PerformerOf",
+            "ProducerOf"
+          ],
+          "upstreamCount": 11,
+          "downstreamCount": 2
+        },
+        {
+          "id": 16372,
+          "name": "Boundless Blue Symphony",
+          "type": "Album",
+          "year": 1989,
+          "genre": "Southern Gothic Rock",
+          "notable": true,
+          "roles": [
+            "ProducerOf"
+          ],
+          "upstreamCount": 3,
+          "downstreamCount": 1
+        },
+        {
+          "id": 5110,
+          "name": "Wilderness Vows at Twilight",
+          "type": "Song",
+          "year": 1991,
+          "genre": "Indie Pop",
+          "notable": true,
+          "roles": [
+            "ProducerOf"
+          ],
+          "upstreamCount": 27,
+          "downstreamCount": 2
+        },
+        {
+          "id": 6868,
+          "name": "Turning the Page",
+          "type": "Album",
+          "year": 1992,
+          "genre": "Indie Pop",
+          "notable": true,
+          "roles": [
+            "LyricistOf",
+            "PerformerOf"
+          ],
+          "upstreamCount": 11,
+          "downstreamCount": 1
+        },
+        {
+          "id": 10549,
+          "name": "Unfinished Conversations",
+          "type": "Song",
+          "year": 1993,
+          "genre": "Indie Pop",
+          "notable": true,
+          "roles": [
+            "ComposerOf"
+          ],
+          "upstreamCount": 10,
+          "downstreamCount": 2
+        },
+        {
+          "id": 8814,
+          "name": "Longitude of Longing",
+          "type": "Song",
+          "year": 1994,
+          "genre": "Alternative Rock",
+          "notable": true,
+          "roles": [
+            "ComposerOf",
+            "PerformerOf"
+          ],
+          "upstreamCount": 6,
+          "downstreamCount": 1
+        },
+        {
+          "id": 6745,
+          "name": "Temporal Horizon",
+          "type": "Song",
+          "year": 1994,
+          "genre": "Indie Pop",
+          "notable": true,
+          "roles": [
+            "PerformerOf",
+            "ProducerOf"
+          ],
+          "upstreamCount": 14,
+          "downstreamCount": 2
+        },
+        {
+          "id": 13357,
+          "name": "Harvest Moon's Embrace",
+          "type": "Album",
+          "year": 1995,
+          "genre": "Southern Gothic Rock",
+          "notable": true,
+          "roles": [
+            "PerformerOf"
+          ],
+          "upstreamCount": 19,
+          "downstreamCount": 1
+        },
+        {
+          "id": 2068,
+          "name": "Mechanical Memoirs",
+          "type": "Song",
+          "year": 1996,
+          "genre": "Southern Gothic Rock",
+          "notable": true,
+          "roles": [
+            "PerformerOf"
+          ],
+          "upstreamCount": 10,
+          "downstreamCount": 3
+        },
+        {
+          "id": 16296,
+          "name": "Broken Compass Heart",
+          "type": "Song",
+          "year": 1997,
+          "genre": "Southern Gothic Rock",
+          "notable": true,
+          "roles": [
+            "LyricistOf",
+            "PerformerOf"
+          ],
+          "upstreamCount": 3,
+          "downstreamCount": 1
+        },
+        {
+          "id": 16495,
+          "name": "Landscapes of a Forgotten Melody",
+          "type": "Song",
+          "year": 1997,
+          "genre": "Southern Gothic Rock",
+          "notable": true,
+          "roles": [
+            "LyricistOf"
+          ],
+          "upstreamCount": 16,
+          "downstreamCount": 4
+        },
+        {
+          "id": 10090,
+          "name": "Candlelight Confessions",
+          "type": "Song",
+          "year": 1998,
+          "genre": "Southern Gothic Rock",
+          "notable": true,
+          "roles": [
+            "ProducerOf"
+          ],
+          "upstreamCount": 14,
+          "downstreamCount": 8
+        },
+        {
+          "id": 5279,
+          "name": "Silent Walls",
+          "type": "Song",
+          "year": 1998,
+          "genre": "Indie Pop",
+          "notable": true,
+          "roles": [
+            "PerformerOf"
+          ],
+          "upstreamCount": 7,
+          "downstreamCount": 2
+        },
+        {
+          "id": 15456,
+          "name": "Yolun Yarısı (Halfway Home)",
+          "type": "Song",
+          "year": 1999,
+          "genre": "Southern Gothic Rock",
+          "notable": true,
+          "roles": [
+            "PerformerOf",
+            "ProducerOf"
+          ],
+          "upstreamCount": 12,
+          "downstreamCount": 2
+        },
+        {
+          "id": 13639,
+          "name": "Aqua Mechanica",
+          "type": "Song",
+          "year": 2000,
+          "genre": "Southern Gothic Rock",
+          "notable": true,
+          "roles": [
+            "PerformerOf"
+          ],
+          "upstreamCount": 4,
+          "downstreamCount": 9
+        },
+        {
+          "id": 2792,
+          "name": "Staccato Soldiers",
+          "type": "Album",
+          "year": 2000,
+          "genre": "Indie Pop",
+          "notable": true,
+          "roles": [
+            "ComposerOf"
+          ],
+          "upstreamCount": 4,
+          "downstreamCount": 1
+        },
+        {
+          "id": 4618,
+          "name": "Shadows of the Thames Playground",
+          "type": "Album",
+          "year": 2003,
+          "genre": "Southern Gothic Rock",
+          "notable": true,
+          "roles": [
+            "ComposerOf"
+          ],
+          "upstreamCount": 5,
+          "downstreamCount": 3
+        },
+        {
+          "id": 4854,
+          "name": "Echoes from the Vatican Walls",
+          "type": "Song",
+          "year": 2004,
+          "genre": "Southern Gothic Rock",
+          "notable": true,
+          "roles": [
+            "PerformerOf"
+          ],
+          "upstreamCount": 9,
+          "downstreamCount": 5
+        },
+        {
+          "id": 12041,
+          "name": "Whispers and Touches",
+          "type": "Song",
+          "year": 2004,
+          "genre": "Southern Gothic Rock",
+          "notable": true,
+          "roles": [
+            "ProducerOf"
+          ],
+          "upstreamCount": 9,
+          "downstreamCount": 10
+        },
+        {
+          "id": 14299,
+          "name": "Crossroads at Dusk",
+          "type": "Song",
+          "year": 2005,
+          "genre": "Southern Gothic Rock",
+          "notable": true,
+          "roles": [
+            "ProducerOf"
+          ],
+          "upstreamCount": 2,
+          "downstreamCount": 6
+        },
+        {
+          "id": 5839,
+          "name": "Permanent Horizon",
+          "type": "Song",
+          "year": 2006,
+          "genre": "Southern Gothic Rock",
+          "notable": true,
+          "roles": [
+            "ComposerOf",
+            "PerformerOf"
+          ],
+          "upstreamCount": 3,
+          "downstreamCount": 7
+        },
+        {
+          "id": 13874,
+          "name": "Whistle and Steel",
+          "type": "Album",
+          "year": 2006,
+          "genre": "Southern Gothic Rock",
+          "notable": false,
+          "roles": [
+            "ProducerOf"
+          ],
+          "upstreamCount": 3,
+          "downstreamCount": 4
+        },
+        {
+          "id": 3115,
+          "name": "Trenches of Sorrow",
+          "type": "Album",
+          "year": 2008,
+          "genre": "Indie Pop",
+          "notable": true,
+          "roles": [
+            "PerformerOf",
+            "ProducerOf"
+          ],
+          "upstreamCount": 3,
+          "downstreamCount": 5
+        },
+        {
+          "id": 8891,
+          "name": "The Pound of Flesh Sonata",
+          "type": "Song",
+          "year": 2009,
+          "genre": "Southern Gothic Rock",
+          "notable": true,
+          "roles": [
+            "PerformerOf"
+          ],
+          "upstreamCount": 5,
+          "downstreamCount": 9
+        },
+        {
+          "id": 13001,
+          "name": "Wooden Heart's Whisper",
+          "type": "Album",
+          "year": 2009,
+          "genre": "Southern Gothic Rock",
+          "notable": true,
+          "roles": [
+            "ProducerOf"
+          ],
+          "upstreamCount": 5,
+          "downstreamCount": 7
+        },
+        {
+          "id": 11109,
+          "name": "Paths Beyond Memory",
+          "type": "Song",
+          "year": 2012,
+          "genre": "Emo/Pop Punk",
+          "notable": true,
+          "roles": [
+            "LyricistOf"
+          ],
+          "upstreamCount": 2,
+          "downstreamCount": 7
+        },
+        {
+          "id": 9586,
+          "name": "Reindeer Breath Melody",
+          "type": "Album",
+          "year": 2013,
+          "genre": "Indie Pop",
+          "notable": true,
+          "roles": [
+            "ComposerOf"
+          ],
+          "upstreamCount": 6,
+          "downstreamCount": 7
+        },
+        {
+          "id": 15744,
+          "name": "Broken Again",
+          "type": "Song",
+          "year": 2014,
+          "genre": "Indie Pop",
+          "notable": true,
+          "roles": [
+            "LyricistOf"
+          ],
+          "upstreamCount": 5,
+          "downstreamCount": 9
+        },
+        {
+          "id": 12042,
+          "name": "Gentle Heart's Embrace",
+          "type": "Song",
+          "year": 2014,
+          "genre": "Southern Gothic Rock",
+          "notable": false,
+          "roles": [
+            "ProducerOf"
+          ],
+          "upstreamCount": 3,
+          "downstreamCount": 7
+        },
+        {
+          "id": 12105,
+          "name": "Mannequin's Whisper",
+          "type": "Song",
+          "year": 2017,
+          "genre": "Southern Gothic Rock",
+          "notable": true,
+          "roles": [
+            "LyricistOf",
+            "PerformerOf"
+          ],
+          "upstreamCount": 2,
+          "downstreamCount": 10
+        },
+        {
+          "id": 8910,
+          "name": "Romantic Relay",
+          "type": "Song",
+          "year": 2019,
+          "genre": "Southern Gothic Rock",
+          "notable": true,
+          "roles": [
+            "ProducerOf"
+          ],
+          "upstreamCount": 5,
+          "downstreamCount": 5
+        },
+        {
+          "id": 10085,
+          "name": "Whispers of Sacred Silence",
+          "type": "Album",
+          "year": 2021,
+          "genre": "Southern Gothic Rock",
+          "notable": true,
+          "roles": [
+            "PerformerOf"
+          ],
+          "upstreamCount": 3,
+          "downstreamCount": 11
+        },
+        {
+          "id": 8708,
+          "name": "Canvas Whispers",
+          "type": "Song",
+          "year": 2023,
+          "genre": "Emo/Pop Punk",
+          "notable": true,
+          "roles": [
+            "LyricistOf"
+          ],
+          "upstreamCount": 3,
+          "downstreamCount": 5
+        },
+        {
+          "id": 7739,
+          "name": "Corações em Chamas (Hearts on Fire)",
+          "type": "Song",
+          "year": 2023,
+          "genre": "Southern Gothic Rock",
+          "notable": true,
+          "roles": [
+            "ProducerOf"
+          ],
+          "upstreamCount": 3,
+          "downstreamCount": 10
+        },
+        {
+          "id": 10453,
+          "name": "Whispers of Devotion",
+          "type": "Song",
+          "year": 2026,
+          "genre": "Southern Gothic Rock",
+          "notable": true,
+          "roles": [
+            "ProducerOf"
+          ],
+          "upstreamCount": 4,
+          "downstreamCount": 8
+        },
+        {
+          "id": 13984,
+          "name": "Whispers of a Poet's Ink",
+          "type": "Song",
+          "year": 2026,
+          "genre": "Indie Pop",
+          "notable": true,
+          "roles": [
+            "ProducerOf"
+          ],
+          "upstreamCount": 5,
+          "downstreamCount": 9
+        },
+        {
+          "id": 16348,
+          "name": "Iron Hooves and Leather Reins",
+          "type": "Song",
+          "year": 2030,
+          "genre": "Alternative Rock",
+          "notable": true,
+          "roles": [
+            "ProducerOf"
+          ],
+          "upstreamCount": 3,
+          "downstreamCount": 7
+        }
+      ]
+    },
+    {
+      "id": 1716,
+      "name": "Kimberly Snyder",
+      "group": [
+        "Sonic Renegade"
+      ],
+      "careerWorks": [
+        {
+          "id": 9335,
+          "name": "Scarves and Streetlight Shadows",
+          "type": "Song",
+          "year": 2016,
+          "genre": "Indie Rock",
+          "notable": true,
+          "roles": [
+            "PerformerOf"
+          ],
+          "upstreamCount": 11,
+          "downstreamCount": 2
+        },
+        {
+          "id": 10281,
+          "name": "Timelines Converge",
+          "type": "Song",
+          "year": 2016,
+          "genre": "Synthwave",
+          "notable": true,
+          "roles": [
+            "PerformerOf",
+            "ProducerOf"
+          ],
+          "upstreamCount": 23,
+          "downstreamCount": 2
+        },
+        {
+          "id": 10342,
+          "name": "Carols of the Silent Night",
+          "type": "Song",
+          "year": 2017,
+          "genre": "Dream Pop",
+          "notable": true,
+          "roles": [
+            "ComposerOf",
+            "PerformerOf"
+          ],
+          "upstreamCount": 29,
+          "downstreamCount": 4
+        },
+        {
+          "id": 9995,
+          "name": "Ethereal Afterthoughts",
+          "type": "Song",
+          "year": 2018,
+          "genre": "Dream Pop",
+          "notable": true,
+          "roles": [
+            "PerformerOf"
+          ],
+          "upstreamCount": 20,
+          "downstreamCount": 3
+        },
+        {
+          "id": 6229,
+          "name": "Stones of the Holy City",
+          "type": "Album",
+          "year": 2018,
+          "genre": "Synthwave",
+          "notable": true,
+          "roles": [
+            "PerformerOf",
+            "ProducerOf"
+          ],
+          "upstreamCount": 3,
+          "downstreamCount": 4
+        },
+        {
+          "id": 10747,
+          "name": "Cheerful Pathways",
+          "type": "Song",
+          "year": 2019,
+          "genre": "Dream Pop",
+          "notable": true,
+          "roles": [
+            "LyricistOf"
+          ],
+          "upstreamCount": 20,
+          "downstreamCount": 2
+        },
+        {
+          "id": 8245,
+          "name": "Tanah Kita Bangkit",
+          "type": "Album",
+          "year": 2019,
+          "genre": "Space Rock",
+          "notable": true,
+          "roles": [
+            "PerformerOf"
+          ],
+          "upstreamCount": 24,
+          "downstreamCount": 3
+        },
+        {
+          "id": 13302,
+          "name": "Fair Exchange",
+          "type": "Song",
+          "year": 2020,
+          "genre": "Indie Rock",
+          "notable": true,
+          "roles": [
+            "PerformerOf",
+            "ProducerOf"
+          ],
+          "upstreamCount": 16,
+          "downstreamCount": 7
+        },
+        {
+          "id": 11479,
+          "name": "Childhood Memories Never Fade",
+          "type": "Album",
+          "year": 2023,
+          "genre": "Dream Pop",
+          "notable": true,
+          "roles": [
+            "PerformerOf",
+            "ProducerOf"
+          ],
+          "upstreamCount": 10,
+          "downstreamCount": 3
+        },
+        {
+          "id": 11847,
+          "name": "Echoes of a Global Generation",
+          "type": "Song",
+          "year": 2023,
+          "genre": "Dream Pop",
+          "notable": true,
+          "roles": [
+            "PerformerOf"
+          ],
+          "upstreamCount": 9,
+          "downstreamCount": 7
+        },
+        {
+          "id": 1915,
+          "name": "Fragments of Joy",
+          "type": "Song",
+          "year": 2023,
+          "genre": "Synthwave",
+          "notable": true,
+          "roles": [
+            "ProducerOf"
+          ],
+          "upstreamCount": 11,
+          "downstreamCount": 10
+        },
+        {
+          "id": 14057,
+          "name": "Fragments of a Simple Girl",
+          "type": "Song",
+          "year": 2023,
+          "genre": "Synthwave",
+          "notable": true,
+          "roles": [
+            "PerformerOf"
+          ],
+          "upstreamCount": 11,
+          "downstreamCount": 5
+        },
+        {
+          "id": 10855,
+          "name": "Maria's Obeskrivna Minnen (Maria's Unwritten Memories)",
+          "type": "Song",
+          "year": 2023,
+          "genre": "Dream Pop",
+          "notable": true,
+          "roles": [
+            "PerformerOf"
+          ],
+          "upstreamCount": 13,
+          "downstreamCount": 5
+        },
+        {
+          "id": 13068,
+          "name": "Partner or Pretender",
+          "type": "Song",
+          "year": 2023,
+          "genre": "Synthwave",
+          "notable": true,
+          "roles": [
+            "ProducerOf"
+          ],
+          "upstreamCount": 7,
+          "downstreamCount": 10
+        },
+        {
+          "id": 6233,
+          "name": "Pilgrimage of Longing",
+          "type": "Album",
+          "year": 2023,
+          "genre": "Dream Pop",
+          "notable": true,
+          "roles": [
+            "ProducerOf"
+          ],
+          "upstreamCount": 3,
+          "downstreamCount": 7
+        },
+        {
+          "id": 12043,
+          "name": "Soft Love's First Light",
+          "type": "Song",
+          "year": 2023,
+          "genre": "Dream Pop",
+          "notable": true,
+          "roles": [
+            "PerformerOf",
+            "ProducerOf"
+          ],
+          "upstreamCount": 25,
+          "downstreamCount": 6
+        },
+        {
+          "id": 11225,
+          "name": "Beethoven's Unheard Conversation",
+          "type": "Song",
+          "year": 2024,
+          "genre": "Synthwave",
+          "notable": true,
+          "roles": [
+            "PerformerOf",
+            "ProducerOf"
+          ],
+          "upstreamCount": 11,
+          "downstreamCount": 6
+        },
+        {
+          "id": 12204,
+          "name": "Shadows Between Us",
+          "type": "Song",
+          "year": 2024,
+          "genre": "Symphonic Metal",
+          "notable": true,
+          "roles": [
+            "PerformerOf"
+          ],
+          "upstreamCount": 10,
+          "downstreamCount": 6
+        },
+        {
+          "id": 10659,
+          "name": "Silent Hooves, Whispering Forest",
+          "type": "Song",
+          "year": 2025,
+          "genre": "Dream Pop",
+          "notable": true,
+          "roles": [
+            "LyricistOf",
+            "PerformerOf"
+          ],
+          "upstreamCount": 10,
+          "downstreamCount": 8
+        },
+        {
+          "id": 11331,
+          "name": "Sovereign's Whisper",
+          "type": "Album",
+          "year": 2025,
+          "genre": "Dream Pop",
+          "notable": true,
+          "roles": [
+            "PerformerOf"
+          ],
+          "upstreamCount": 11,
+          "downstreamCount": 8
+        },
+        {
+          "id": 9030,
+          "name": "Immovable Love",
+          "type": "Song",
+          "year": 2026,
+          "genre": "Indie Rock",
+          "notable": false,
+          "roles": [
+            "ComposerOf",
+            "PerformerOf"
+          ],
+          "upstreamCount": 10,
+          "downstreamCount": 6
+        },
+        {
+          "id": 8604,
+          "name": "Radiant Silhouette",
+          "type": "Song",
+          "year": 2026,
+          "genre": "Synthwave",
+          "notable": true,
+          "roles": [
+            "PerformerOf"
+          ],
+          "upstreamCount": 17,
+          "downstreamCount": 8
+        },
+        {
+          "id": 14498,
+          "name": "Whisper My Identity",
+          "type": "Album",
+          "year": 2026,
+          "genre": "Dream Pop",
+          "notable": true,
+          "roles": [
+            "PerformerOf"
+          ],
+          "upstreamCount": 14,
+          "downstreamCount": 9
+        },
+        {
+          "id": 16363,
+          "name": "Counterpoint in Twilight",
+          "type": "Song",
+          "year": 2027,
+          "genre": "Dream Pop",
+          "notable": true,
+          "roles": [
+            "ComposerOf",
+            "PerformerOf"
+          ],
+          "upstreamCount": 3,
+          "downstreamCount": 4
+        },
+        {
+          "id": 13817,
+          "name": "Warsaw Veins",
+          "type": "Song",
+          "year": 2027,
+          "genre": "Space Rock",
+          "notable": true,
+          "roles": [
+            "ProducerOf"
+          ],
+          "upstreamCount": 6,
+          "downstreamCount": 11
+        },
+        {
+          "id": 15805,
+          "name": "Peaks of Passion",
+          "type": "Song",
+          "year": 2028,
+          "genre": "Dream Pop",
+          "notable": true,
+          "roles": [
+            "LyricistOf"
+          ],
+          "upstreamCount": 14,
+          "downstreamCount": 6
+        },
+        {
+          "id": 11184,
+          "name": "Second String Soul",
+          "type": "Song",
+          "year": 2028,
+          "genre": "Dream Pop",
+          "notable": true,
+          "roles": [
+            "ComposerOf"
+          ],
+          "upstreamCount": 9,
+          "downstreamCount": 4
+        },
+        {
+          "id": 1715,
+          "name": "Guardian of the Mountain Winds",
+          "type": "Song",
+          "year": 2029,
+          "genre": "Dream Pop",
+          "notable": true,
+          "roles": [
+            "LyricistOf",
+            "PerformerOf"
+          ],
+          "upstreamCount": 8,
+          "downstreamCount": 9
+        },
+        {
+          "id": 13257,
+          "name": "Playful Improvisation",
+          "type": "Song",
+          "year": 2029,
+          "genre": "Post-Apocalyptic Folk",
+          "notable": false,
+          "roles": [
+            "PerformerOf",
+            "ProducerOf"
+          ],
+          "upstreamCount": 6,
+          "downstreamCount": 3
+        }
+      ]
+    }
+  ]
+}
